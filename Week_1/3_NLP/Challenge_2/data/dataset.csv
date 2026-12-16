@@ -1,0 +1,1501 @@
+review,sentiment
+This product is amazing,Positive
+This product is terrible,Negative
+I absolutely love this phone,Positive
+I regret buying this phone,Negative
+Excellent quality and performance,Positive
+Poor quality and slow performance,Negative
+Very happy with my purchase,Positive
+Very disappointed with my purchase,Negative
+The camera is fantastic,Positive
+The camera is awful,Negative
+Battery life is wonderful,Positive
+Battery life is extremely poor,Negative
+Great value for money,Positive
+Not worth the money,Negative
+This is a brilliant product,Positive
+This is a frustrating product,Negative
+I am satisfied with the quality,Positive
+The quality is below expectations,Negative
+Really good experience,Positive
+Really bad experience,Negative
+The product works perfectly,Positive
+The product stopped working,Negative
+Setup was quick and easy,Positive
+Setup was confusing and difficult,Negative
+The design looks beautiful,Positive
+The design looks cheap,Negative
+Performance is smooth and reliable,Positive
+Performance is slow and unreliable,Negative
+Customer service was helpful,Positive
+Customer service was unhelpful,Negative
+It exceeded my expectations,Positive
+It failed to meet my expectations,Negative
+The build quality feels premium,Positive
+The build quality feels weak,Negative
+I would definitely recommend it,Positive
+I would not recommend it,Negative
+Fast delivery and great packaging,Positive
+Delivery was late and packaging was damaged,Negative
+Everything works as advertised,Positive
+It does not work as advertised,Negative
+The display is bright and clear,Positive
+The display is dim and unclear,Negative
+Audio quality is excellent,Positive
+Audio quality is disappointing,Negative
+Easy to use and very convenient,Positive
+Difficult to use and inconvenient,Negative
+A fantastic purchase overall,Positive
+A disappointing purchase overall,Negative
+I am impressed by the results,Positive
+I am unhappy with the results,Negative
+This product is amazing and I am pleased with it,Positive
+This product is terrible and I am unhappy with it,Negative
+I absolutely love this phone and I am pleased with it,Positive
+I regret buying this phone and I am unhappy with it,Negative
+Excellent quality and performance and I am pleased with it,Positive
+Poor quality and slow performance and I am unhappy with it,Negative
+Very happy with my purchase and I am pleased with it,Positive
+Very disappointed with my purchase and I am unhappy with it,Negative
+The camera is fantastic and I am pleased with it,Positive
+The camera is awful and I am unhappy with it,Negative
+Battery life is wonderful and I am pleased with it,Positive
+Battery life is extremely poor and I am unhappy with it,Negative
+Great value for money and I am pleased with it,Positive
+Not worth the money and I am unhappy with it,Negative
+This is a brilliant product and I am pleased with it,Positive
+This is a frustrating product and I am unhappy with it,Negative
+I am satisfied with the quality and I am pleased with it,Positive
+The quality is below expectations and I am unhappy with it,Negative
+Really good experience and I am pleased with it,Positive
+Really bad experience and I am unhappy with it,Negative
+The product works perfectly and I am pleased with it,Positive
+The product stopped working and I am unhappy with it,Negative
+Setup was quick and easy and I am pleased with it,Positive
+Setup was confusing and difficult and I am unhappy with it,Negative
+The design looks beautiful and I am pleased with it,Positive
+The design looks cheap and I am unhappy with it,Negative
+Performance is smooth and reliable and I am pleased with it,Positive
+Performance is slow and unreliable and I am unhappy with it,Negative
+Customer service was helpful and I am pleased with it,Positive
+Customer service was unhelpful and I am unhappy with it,Negative
+It exceeded my expectations and I am pleased with it,Positive
+It failed to meet my expectations and I am unhappy with it,Negative
+The build quality feels premium and I am pleased with it,Positive
+The build quality feels weak and I am unhappy with it,Negative
+I would definitely recommend it and I am pleased with it,Positive
+I would not recommend it and I am unhappy with it,Negative
+Fast delivery and great packaging and I am pleased with it,Positive
+Delivery was late and packaging was damaged and I am unhappy with it,Negative
+Everything works as advertised and I am pleased with it,Positive
+It does not work as advertised and I am unhappy with it,Negative
+The display is bright and clear and I am pleased with it,Positive
+The display is dim and unclear and I am unhappy with it,Negative
+Audio quality is excellent and I am pleased with it,Positive
+Audio quality is disappointing and I am unhappy with it,Negative
+Easy to use and very convenient and I am pleased with it,Positive
+Difficult to use and inconvenient and I am unhappy with it,Negative
+A fantastic purchase overall and I am pleased with it,Positive
+A disappointing purchase overall and I am unhappy with it,Negative
+I am impressed by the results and I am pleased with it,Positive
+I am unhappy with the results and I am unhappy with it,Negative
+This product is amazing so far,Positive
+This product is terrible so far,Negative
+I absolutely love this phone so far,Positive
+I regret buying this phone so far,Negative
+Excellent quality and performance so far,Positive
+Poor quality and slow performance so far,Negative
+Very happy with my purchase so far,Positive
+Very disappointed with my purchase so far,Negative
+The camera is fantastic so far,Positive
+The camera is awful so far,Negative
+Battery life is wonderful so far,Positive
+Battery life is extremely poor so far,Negative
+Great value for money so far,Positive
+Not worth the money so far,Negative
+This is a brilliant product so far,Positive
+This is a frustrating product so far,Negative
+I am satisfied with the quality so far,Positive
+The quality is below expectations so far,Negative
+Really good experience so far,Positive
+Really bad experience so far,Negative
+The product works perfectly so far,Positive
+The product stopped working so far,Negative
+Setup was quick and easy so far,Positive
+Setup was confusing and difficult so far,Negative
+The design looks beautiful so far,Positive
+The design looks cheap so far,Negative
+Performance is smooth and reliable so far,Positive
+Performance is slow and unreliable so far,Negative
+Customer service was helpful so far,Positive
+Customer service was unhelpful so far,Negative
+It exceeded my expectations so far,Positive
+It failed to meet my expectations so far,Negative
+The build quality feels premium so far,Positive
+The build quality feels weak so far,Negative
+I would definitely recommend it so far,Positive
+I would not recommend it so far,Negative
+Fast delivery and great packaging so far,Positive
+Delivery was late and packaging was damaged so far,Negative
+Everything works as advertised so far,Positive
+It does not work as advertised so far,Negative
+The display is bright and clear so far,Positive
+The display is dim and unclear so far,Negative
+Audio quality is excellent so far,Positive
+Audio quality is disappointing so far,Negative
+Easy to use and very convenient so far,Positive
+Difficult to use and inconvenient so far,Negative
+A fantastic purchase overall so far,Positive
+A disappointing purchase overall so far,Negative
+I am impressed by the results so far,Positive
+I am unhappy with the results so far,Negative
+This product is amazing after using it for a week,Positive
+This product is terrible after using it for a week,Negative
+I absolutely love this phone after using it for a week,Positive
+I regret buying this phone after using it for a week,Negative
+Excellent quality and performance after using it for a week,Positive
+Poor quality and slow performance after using it for a week,Negative
+Very happy with my purchase after using it for a week,Positive
+Very disappointed with my purchase after using it for a week,Negative
+The camera is fantastic after using it for a week,Positive
+The camera is awful after using it for a week,Negative
+Battery life is wonderful after using it for a week,Positive
+Battery life is extremely poor after using it for a week,Negative
+Great value for money after using it for a week,Positive
+Not worth the money after using it for a week,Negative
+This is a brilliant product after using it for a week,Positive
+This is a frustrating product after using it for a week,Negative
+I am satisfied with the quality after using it for a week,Positive
+The quality is below expectations after using it for a week,Negative
+Really good experience after using it for a week,Positive
+Really bad experience after using it for a week,Negative
+The product works perfectly after using it for a week,Positive
+The product stopped working after using it for a week,Negative
+Setup was quick and easy after using it for a week,Positive
+Setup was confusing and difficult after using it for a week,Negative
+The design looks beautiful after using it for a week,Positive
+The design looks cheap after using it for a week,Negative
+Performance is smooth and reliable after using it for a week,Positive
+Performance is slow and unreliable after using it for a week,Negative
+Customer service was helpful after using it for a week,Positive
+Customer service was unhelpful after using it for a week,Negative
+It exceeded my expectations after using it for a week,Positive
+It failed to meet my expectations after using it for a week,Negative
+The build quality feels premium after using it for a week,Positive
+The build quality feels weak after using it for a week,Negative
+I would definitely recommend it after using it for a week,Positive
+I would not recommend it after using it for a week,Negative
+Fast delivery and great packaging after using it for a week,Positive
+Delivery was late and packaging was damaged after using it for a week,Negative
+Everything works as advertised after using it for a week,Positive
+It does not work as advertised after using it for a week,Negative
+The display is bright and clear after using it for a week,Positive
+The display is dim and unclear after using it for a week,Negative
+Audio quality is excellent after using it for a week,Positive
+Audio quality is disappointing after using it for a week,Negative
+Easy to use and very convenient after using it for a week,Positive
+Difficult to use and inconvenient after using it for a week,Negative
+A fantastic purchase overall after using it for a week,Positive
+A disappointing purchase overall after using it for a week,Negative
+I am impressed by the results after using it for a week,Positive
+I am unhappy with the results after using it for a week,Negative
+This product is amazing and it feels worth the price,Positive
+This product is terrible and it feels like a waste of money,Negative
+I absolutely love this phone and it feels worth the price,Positive
+I regret buying this phone and it feels like a waste of money,Negative
+Excellent quality and performance and it feels worth the price,Positive
+Poor quality and slow performance and it feels like a waste of money,Negative
+Very happy with my purchase and it feels worth the price,Positive
+Very disappointed with my purchase and it feels like a waste of money,Negative
+The camera is fantastic and it feels worth the price,Positive
+The camera is awful and it feels like a waste of money,Negative
+Battery life is wonderful and it feels worth the price,Positive
+Battery life is extremely poor and it feels like a waste of money,Negative
+Great value for money and it feels worth the price,Positive
+Not worth the money and it feels like a waste of money,Negative
+This is a brilliant product and it feels worth the price,Positive
+This is a frustrating product and it feels like a waste of money,Negative
+I am satisfied with the quality and it feels worth the price,Positive
+The quality is below expectations and it feels like a waste of money,Negative
+Really good experience and it feels worth the price,Positive
+Really bad experience and it feels like a waste of money,Negative
+The product works perfectly and it feels worth the price,Positive
+The product stopped working and it feels like a waste of money,Negative
+Setup was quick and easy and it feels worth the price,Positive
+Setup was confusing and difficult and it feels like a waste of money,Negative
+The design looks beautiful and it feels worth the price,Positive
+The design looks cheap and it feels like a waste of money,Negative
+Performance is smooth and reliable and it feels worth the price,Positive
+Performance is slow and unreliable and it feels like a waste of money,Negative
+Customer service was helpful and it feels worth the price,Positive
+Customer service was unhelpful and it feels like a waste of money,Negative
+It exceeded my expectations and it feels worth the price,Positive
+It failed to meet my expectations and it feels like a waste of money,Negative
+The build quality feels premium and it feels worth the price,Positive
+The build quality feels weak and it feels like a waste of money,Negative
+I would definitely recommend it and it feels worth the price,Positive
+I would not recommend it and it feels like a waste of money,Negative
+Fast delivery and great packaging and it feels worth the price,Positive
+Delivery was late and packaging was damaged and it feels like a waste of money,Negative
+Everything works as advertised and it feels worth the price,Positive
+It does not work as advertised and it feels like a waste of money,Negative
+The display is bright and clear and it feels worth the price,Positive
+The display is dim and unclear and it feels like a waste of money,Negative
+Audio quality is excellent and it feels worth the price,Positive
+Audio quality is disappointing and it feels like a waste of money,Negative
+Easy to use and very convenient and it feels worth the price,Positive
+Difficult to use and inconvenient and it feels like a waste of money,Negative
+A fantastic purchase overall and it feels worth the price,Positive
+A disappointing purchase overall and it feels like a waste of money,Negative
+I am impressed by the results and it feels worth the price,Positive
+I am unhappy with the results and it feels like a waste of money,Negative
+This product is amazing compared with my previous one,Positive
+This product is terrible compared with my previous one,Negative
+I absolutely love this phone compared with my previous one,Positive
+I regret buying this phone compared with my previous one,Negative
+Excellent quality and performance compared with my previous one,Positive
+Poor quality and slow performance compared with my previous one,Negative
+Very happy with my purchase compared with my previous one,Positive
+Very disappointed with my purchase compared with my previous one,Negative
+The camera is fantastic compared with my previous one,Positive
+The camera is awful compared with my previous one,Negative
+Battery life is wonderful compared with my previous one,Positive
+Battery life is extremely poor compared with my previous one,Negative
+Great value for money compared with my previous one,Positive
+Not worth the money compared with my previous one,Negative
+This is a brilliant product compared with my previous one,Positive
+This is a frustrating product compared with my previous one,Negative
+I am satisfied with the quality compared with my previous one,Positive
+The quality is below expectations compared with my previous one,Negative
+Really good experience compared with my previous one,Positive
+Really bad experience compared with my previous one,Negative
+The product works perfectly compared with my previous one,Positive
+The product stopped working compared with my previous one,Negative
+Setup was quick and easy compared with my previous one,Positive
+Setup was confusing and difficult compared with my previous one,Negative
+The design looks beautiful compared with my previous one,Positive
+The design looks cheap compared with my previous one,Negative
+Performance is smooth and reliable compared with my previous one,Positive
+Performance is slow and unreliable compared with my previous one,Negative
+Customer service was helpful compared with my previous one,Positive
+Customer service was unhelpful compared with my previous one,Negative
+It exceeded my expectations compared with my previous one,Positive
+It failed to meet my expectations compared with my previous one,Negative
+The build quality feels premium compared with my previous one,Positive
+The build quality feels weak compared with my previous one,Negative
+I would definitely recommend it compared with my previous one,Positive
+I would not recommend it compared with my previous one,Negative
+Fast delivery and great packaging compared with my previous one,Positive
+Delivery was late and packaging was damaged compared with my previous one,Negative
+Everything works as advertised compared with my previous one,Positive
+It does not work as advertised compared with my previous one,Negative
+The display is bright and clear compared with my previous one,Positive
+The display is dim and unclear compared with my previous one,Negative
+Audio quality is excellent compared with my previous one,Positive
+Audio quality is disappointing compared with my previous one,Negative
+Easy to use and very convenient compared with my previous one,Positive
+Difficult to use and inconvenient compared with my previous one,Negative
+A fantastic purchase overall compared with my previous one,Positive
+A disappointing purchase overall compared with my previous one,Negative
+I am impressed by the results compared with my previous one,Positive
+I am unhappy with the results compared with my previous one,Negative
+This product is amazing and I am pleased with it,Positive
+This product is terrible and I am unhappy with it,Negative
+I absolutely love this phone and I am pleased with it,Positive
+I regret buying this phone and I am unhappy with it,Negative
+Excellent quality and performance and I am pleased with it,Positive
+Poor quality and slow performance and I am unhappy with it,Negative
+Very happy with my purchase and I am pleased with it,Positive
+Very disappointed with my purchase and I am unhappy with it,Negative
+The camera is fantastic and I am pleased with it,Positive
+The camera is awful and I am unhappy with it,Negative
+Battery life is wonderful and I am pleased with it,Positive
+Battery life is extremely poor and I am unhappy with it,Negative
+Great value for money and I am pleased with it,Positive
+Not worth the money and I am unhappy with it,Negative
+This is a brilliant product and I am pleased with it,Positive
+This is a frustrating product and I am unhappy with it,Negative
+I am satisfied with the quality and I am pleased with it,Positive
+The quality is below expectations and I am unhappy with it,Negative
+Really good experience and I am pleased with it,Positive
+Really bad experience and I am unhappy with it,Negative
+The product works perfectly and I am pleased with it,Positive
+The product stopped working and I am unhappy with it,Negative
+Setup was quick and easy and I am pleased with it,Positive
+Setup was confusing and difficult and I am unhappy with it,Negative
+The design looks beautiful and I am pleased with it,Positive
+The design looks cheap and I am unhappy with it,Negative
+Performance is smooth and reliable and I am pleased with it,Positive
+Performance is slow and unreliable and I am unhappy with it,Negative
+Customer service was helpful and I am pleased with it,Positive
+Customer service was unhelpful and I am unhappy with it,Negative
+It exceeded my expectations and I am pleased with it,Positive
+It failed to meet my expectations and I am unhappy with it,Negative
+The build quality feels premium and I am pleased with it,Positive
+The build quality feels weak and I am unhappy with it,Negative
+I would definitely recommend it and I am pleased with it,Positive
+I would not recommend it and I am unhappy with it,Negative
+Fast delivery and great packaging and I am pleased with it,Positive
+Delivery was late and packaging was damaged and I am unhappy with it,Negative
+Everything works as advertised and I am pleased with it,Positive
+It does not work as advertised and I am unhappy with it,Negative
+The display is bright and clear and I am pleased with it,Positive
+The display is dim and unclear and I am unhappy with it,Negative
+Audio quality is excellent and I am pleased with it,Positive
+Audio quality is disappointing and I am unhappy with it,Negative
+Easy to use and very convenient and I am pleased with it,Positive
+Difficult to use and inconvenient and I am unhappy with it,Negative
+A fantastic purchase overall and I am pleased with it,Positive
+A disappointing purchase overall and I am unhappy with it,Negative
+I am impressed by the results and I am pleased with it,Positive
+I am unhappy with the results and I am unhappy with it,Negative
+This product is amazing so far,Positive
+This product is terrible so far,Negative
+I absolutely love this phone so far,Positive
+I regret buying this phone so far,Negative
+Excellent quality and performance so far,Positive
+Poor quality and slow performance so far,Negative
+Very happy with my purchase so far,Positive
+Very disappointed with my purchase so far,Negative
+The camera is fantastic so far,Positive
+The camera is awful so far,Negative
+Battery life is wonderful so far,Positive
+Battery life is extremely poor so far,Negative
+Great value for money so far,Positive
+Not worth the money so far,Negative
+This is a brilliant product so far,Positive
+This is a frustrating product so far,Negative
+I am satisfied with the quality so far,Positive
+The quality is below expectations so far,Negative
+Really good experience so far,Positive
+Really bad experience so far,Negative
+The product works perfectly so far,Positive
+The product stopped working so far,Negative
+Setup was quick and easy so far,Positive
+Setup was confusing and difficult so far,Negative
+The design looks beautiful so far,Positive
+The design looks cheap so far,Negative
+Performance is smooth and reliable so far,Positive
+Performance is slow and unreliable so far,Negative
+Customer service was helpful so far,Positive
+Customer service was unhelpful so far,Negative
+It exceeded my expectations so far,Positive
+It failed to meet my expectations so far,Negative
+The build quality feels premium so far,Positive
+The build quality feels weak so far,Negative
+I would definitely recommend it so far,Positive
+I would not recommend it so far,Negative
+Fast delivery and great packaging so far,Positive
+Delivery was late and packaging was damaged so far,Negative
+Everything works as advertised so far,Positive
+It does not work as advertised so far,Negative
+The display is bright and clear so far,Positive
+The display is dim and unclear so far,Negative
+Audio quality is excellent so far,Positive
+Audio quality is disappointing so far,Negative
+Easy to use and very convenient so far,Positive
+Difficult to use and inconvenient so far,Negative
+A fantastic purchase overall so far,Positive
+A disappointing purchase overall so far,Negative
+I am impressed by the results so far,Positive
+I am unhappy with the results so far,Negative
+This product is amazing after using it for a week,Positive
+This product is terrible after using it for a week,Negative
+I absolutely love this phone after using it for a week,Positive
+I regret buying this phone after using it for a week,Negative
+Excellent quality and performance after using it for a week,Positive
+Poor quality and slow performance after using it for a week,Negative
+Very happy with my purchase after using it for a week,Positive
+Very disappointed with my purchase after using it for a week,Negative
+The camera is fantastic after using it for a week,Positive
+The camera is awful after using it for a week,Negative
+Battery life is wonderful after using it for a week,Positive
+Battery life is extremely poor after using it for a week,Negative
+Great value for money after using it for a week,Positive
+Not worth the money after using it for a week,Negative
+This is a brilliant product after using it for a week,Positive
+This is a frustrating product after using it for a week,Negative
+I am satisfied with the quality after using it for a week,Positive
+The quality is below expectations after using it for a week,Negative
+Really good experience after using it for a week,Positive
+Really bad experience after using it for a week,Negative
+The product works perfectly after using it for a week,Positive
+The product stopped working after using it for a week,Negative
+Setup was quick and easy after using it for a week,Positive
+Setup was confusing and difficult after using it for a week,Negative
+The design looks beautiful after using it for a week,Positive
+The design looks cheap after using it for a week,Negative
+Performance is smooth and reliable after using it for a week,Positive
+Performance is slow and unreliable after using it for a week,Negative
+Customer service was helpful after using it for a week,Positive
+Customer service was unhelpful after using it for a week,Negative
+It exceeded my expectations after using it for a week,Positive
+It failed to meet my expectations after using it for a week,Negative
+The build quality feels premium after using it for a week,Positive
+The build quality feels weak after using it for a week,Negative
+I would definitely recommend it after using it for a week,Positive
+I would not recommend it after using it for a week,Negative
+Fast delivery and great packaging after using it for a week,Positive
+Delivery was late and packaging was damaged after using it for a week,Negative
+Everything works as advertised after using it for a week,Positive
+It does not work as advertised after using it for a week,Negative
+The display is bright and clear after using it for a week,Positive
+The display is dim and unclear after using it for a week,Negative
+Audio quality is excellent after using it for a week,Positive
+Audio quality is disappointing after using it for a week,Negative
+Easy to use and very convenient after using it for a week,Positive
+Difficult to use and inconvenient after using it for a week,Negative
+A fantastic purchase overall after using it for a week,Positive
+A disappointing purchase overall after using it for a week,Negative
+I am impressed by the results after using it for a week,Positive
+I am unhappy with the results after using it for a week,Negative
+This product is amazing and it feels worth the price,Positive
+This product is terrible and it feels like a waste of money,Negative
+I absolutely love this phone and it feels worth the price,Positive
+I regret buying this phone and it feels like a waste of money,Negative
+Excellent quality and performance and it feels worth the price,Positive
+Poor quality and slow performance and it feels like a waste of money,Negative
+Very happy with my purchase and it feels worth the price,Positive
+Very disappointed with my purchase and it feels like a waste of money,Negative
+The camera is fantastic and it feels worth the price,Positive
+The camera is awful and it feels like a waste of money,Negative
+Battery life is wonderful and it feels worth the price,Positive
+Battery life is extremely poor and it feels like a waste of money,Negative
+Great value for money and it feels worth the price,Positive
+Not worth the money and it feels like a waste of money,Negative
+This is a brilliant product and it feels worth the price,Positive
+This is a frustrating product and it feels like a waste of money,Negative
+I am satisfied with the quality and it feels worth the price,Positive
+The quality is below expectations and it feels like a waste of money,Negative
+Really good experience and it feels worth the price,Positive
+Really bad experience and it feels like a waste of money,Negative
+The product works perfectly and it feels worth the price,Positive
+The product stopped working and it feels like a waste of money,Negative
+Setup was quick and easy and it feels worth the price,Positive
+Setup was confusing and difficult and it feels like a waste of money,Negative
+The design looks beautiful and it feels worth the price,Positive
+The design looks cheap and it feels like a waste of money,Negative
+Performance is smooth and reliable and it feels worth the price,Positive
+Performance is slow and unreliable and it feels like a waste of money,Negative
+Customer service was helpful and it feels worth the price,Positive
+Customer service was unhelpful and it feels like a waste of money,Negative
+It exceeded my expectations and it feels worth the price,Positive
+It failed to meet my expectations and it feels like a waste of money,Negative
+The build quality feels premium and it feels worth the price,Positive
+The build quality feels weak and it feels like a waste of money,Negative
+I would definitely recommend it and it feels worth the price,Positive
+I would not recommend it and it feels like a waste of money,Negative
+Fast delivery and great packaging and it feels worth the price,Positive
+Delivery was late and packaging was damaged and it feels like a waste of money,Negative
+Everything works as advertised and it feels worth the price,Positive
+It does not work as advertised and it feels like a waste of money,Negative
+The display is bright and clear and it feels worth the price,Positive
+The display is dim and unclear and it feels like a waste of money,Negative
+Audio quality is excellent and it feels worth the price,Positive
+Audio quality is disappointing and it feels like a waste of money,Negative
+Easy to use and very convenient and it feels worth the price,Positive
+Difficult to use and inconvenient and it feels like a waste of money,Negative
+A fantastic purchase overall and it feels worth the price,Positive
+A disappointing purchase overall and it feels like a waste of money,Negative
+I am impressed by the results and it feels worth the price,Positive
+I am unhappy with the results and it feels like a waste of money,Negative
+This product is amazing compared with my previous one,Positive
+This product is terrible compared with my previous one,Negative
+I absolutely love this phone compared with my previous one,Positive
+I regret buying this phone compared with my previous one,Negative
+Excellent quality and performance compared with my previous one,Positive
+Poor quality and slow performance compared with my previous one,Negative
+Very happy with my purchase compared with my previous one,Positive
+Very disappointed with my purchase compared with my previous one,Negative
+The camera is fantastic compared with my previous one,Positive
+The camera is awful compared with my previous one,Negative
+Battery life is wonderful compared with my previous one,Positive
+Battery life is extremely poor compared with my previous one,Negative
+Great value for money compared with my previous one,Positive
+Not worth the money compared with my previous one,Negative
+This is a brilliant product compared with my previous one,Positive
+This is a frustrating product compared with my previous one,Negative
+I am satisfied with the quality compared with my previous one,Positive
+The quality is below expectations compared with my previous one,Negative
+Really good experience compared with my previous one,Positive
+Really bad experience compared with my previous one,Negative
+The product works perfectly compared with my previous one,Positive
+The product stopped working compared with my previous one,Negative
+Setup was quick and easy compared with my previous one,Positive
+Setup was confusing and difficult compared with my previous one,Negative
+The design looks beautiful compared with my previous one,Positive
+The design looks cheap compared with my previous one,Negative
+Performance is smooth and reliable compared with my previous one,Positive
+Performance is slow and unreliable compared with my previous one,Negative
+Customer service was helpful compared with my previous one,Positive
+Customer service was unhelpful compared with my previous one,Negative
+It exceeded my expectations compared with my previous one,Positive
+It failed to meet my expectations compared with my previous one,Negative
+The build quality feels premium compared with my previous one,Positive
+The build quality feels weak compared with my previous one,Negative
+I would definitely recommend it compared with my previous one,Positive
+I would not recommend it compared with my previous one,Negative
+Fast delivery and great packaging compared with my previous one,Positive
+Delivery was late and packaging was damaged compared with my previous one,Negative
+Everything works as advertised compared with my previous one,Positive
+It does not work as advertised compared with my previous one,Negative
+The display is bright and clear compared with my previous one,Positive
+The display is dim and unclear compared with my previous one,Negative
+Audio quality is excellent compared with my previous one,Positive
+Audio quality is disappointing compared with my previous one,Negative
+Easy to use and very convenient compared with my previous one,Positive
+Difficult to use and inconvenient compared with my previous one,Negative
+A fantastic purchase overall compared with my previous one,Positive
+A disappointing purchase overall compared with my previous one,Negative
+I am impressed by the results compared with my previous one,Positive
+I am unhappy with the results compared with my previous one,Negative
+This product is amazing and I am pleased with it,Positive
+This product is terrible and I am unhappy with it,Negative
+I absolutely love this phone and I am pleased with it,Positive
+I regret buying this phone and I am unhappy with it,Negative
+Excellent quality and performance and I am pleased with it,Positive
+Poor quality and slow performance and I am unhappy with it,Negative
+Very happy with my purchase and I am pleased with it,Positive
+Very disappointed with my purchase and I am unhappy with it,Negative
+The camera is fantastic and I am pleased with it,Positive
+The camera is awful and I am unhappy with it,Negative
+Battery life is wonderful and I am pleased with it,Positive
+Battery life is extremely poor and I am unhappy with it,Negative
+Great value for money and I am pleased with it,Positive
+Not worth the money and I am unhappy with it,Negative
+This is a brilliant product and I am pleased with it,Positive
+This is a frustrating product and I am unhappy with it,Negative
+I am satisfied with the quality and I am pleased with it,Positive
+The quality is below expectations and I am unhappy with it,Negative
+Really good experience and I am pleased with it,Positive
+Really bad experience and I am unhappy with it,Negative
+The product works perfectly and I am pleased with it,Positive
+The product stopped working and I am unhappy with it,Negative
+Setup was quick and easy and I am pleased with it,Positive
+Setup was confusing and difficult and I am unhappy with it,Negative
+The design looks beautiful and I am pleased with it,Positive
+The design looks cheap and I am unhappy with it,Negative
+Performance is smooth and reliable and I am pleased with it,Positive
+Performance is slow and unreliable and I am unhappy with it,Negative
+Customer service was helpful and I am pleased with it,Positive
+Customer service was unhelpful and I am unhappy with it,Negative
+It exceeded my expectations and I am pleased with it,Positive
+It failed to meet my expectations and I am unhappy with it,Negative
+The build quality feels premium and I am pleased with it,Positive
+The build quality feels weak and I am unhappy with it,Negative
+I would definitely recommend it and I am pleased with it,Positive
+I would not recommend it and I am unhappy with it,Negative
+Fast delivery and great packaging and I am pleased with it,Positive
+Delivery was late and packaging was damaged and I am unhappy with it,Negative
+Everything works as advertised and I am pleased with it,Positive
+It does not work as advertised and I am unhappy with it,Negative
+The display is bright and clear and I am pleased with it,Positive
+The display is dim and unclear and I am unhappy with it,Negative
+Audio quality is excellent and I am pleased with it,Positive
+Audio quality is disappointing and I am unhappy with it,Negative
+Easy to use and very convenient and I am pleased with it,Positive
+Difficult to use and inconvenient and I am unhappy with it,Negative
+A fantastic purchase overall and I am pleased with it,Positive
+A disappointing purchase overall and I am unhappy with it,Negative
+I am impressed by the results and I am pleased with it,Positive
+I am unhappy with the results and I am unhappy with it,Negative
+This product is amazing so far,Positive
+This product is terrible so far,Negative
+I absolutely love this phone so far,Positive
+I regret buying this phone so far,Negative
+Excellent quality and performance so far,Positive
+Poor quality and slow performance so far,Negative
+Very happy with my purchase so far,Positive
+Very disappointed with my purchase so far,Negative
+The camera is fantastic so far,Positive
+The camera is awful so far,Negative
+Battery life is wonderful so far,Positive
+Battery life is extremely poor so far,Negative
+Great value for money so far,Positive
+Not worth the money so far,Negative
+This is a brilliant product so far,Positive
+This is a frustrating product so far,Negative
+I am satisfied with the quality so far,Positive
+The quality is below expectations so far,Negative
+Really good experience so far,Positive
+Really bad experience so far,Negative
+The product works perfectly so far,Positive
+The product stopped working so far,Negative
+Setup was quick and easy so far,Positive
+Setup was confusing and difficult so far,Negative
+The design looks beautiful so far,Positive
+The design looks cheap so far,Negative
+Performance is smooth and reliable so far,Positive
+Performance is slow and unreliable so far,Negative
+Customer service was helpful so far,Positive
+Customer service was unhelpful so far,Negative
+It exceeded my expectations so far,Positive
+It failed to meet my expectations so far,Negative
+The build quality feels premium so far,Positive
+The build quality feels weak so far,Negative
+I would definitely recommend it so far,Positive
+I would not recommend it so far,Negative
+Fast delivery and great packaging so far,Positive
+Delivery was late and packaging was damaged so far,Negative
+Everything works as advertised so far,Positive
+It does not work as advertised so far,Negative
+The display is bright and clear so far,Positive
+The display is dim and unclear so far,Negative
+Audio quality is excellent so far,Positive
+Audio quality is disappointing so far,Negative
+Easy to use and very convenient so far,Positive
+Difficult to use and inconvenient so far,Negative
+A fantastic purchase overall so far,Positive
+A disappointing purchase overall so far,Negative
+I am impressed by the results so far,Positive
+I am unhappy with the results so far,Negative
+This product is amazing after using it for a week,Positive
+This product is terrible after using it for a week,Negative
+I absolutely love this phone after using it for a week,Positive
+I regret buying this phone after using it for a week,Negative
+Excellent quality and performance after using it for a week,Positive
+Poor quality and slow performance after using it for a week,Negative
+Very happy with my purchase after using it for a week,Positive
+Very disappointed with my purchase after using it for a week,Negative
+The camera is fantastic after using it for a week,Positive
+The camera is awful after using it for a week,Negative
+Battery life is wonderful after using it for a week,Positive
+Battery life is extremely poor after using it for a week,Negative
+Great value for money after using it for a week,Positive
+Not worth the money after using it for a week,Negative
+This is a brilliant product after using it for a week,Positive
+This is a frustrating product after using it for a week,Negative
+I am satisfied with the quality after using it for a week,Positive
+The quality is below expectations after using it for a week,Negative
+Really good experience after using it for a week,Positive
+Really bad experience after using it for a week,Negative
+The product works perfectly after using it for a week,Positive
+The product stopped working after using it for a week,Negative
+Setup was quick and easy after using it for a week,Positive
+Setup was confusing and difficult after using it for a week,Negative
+The design looks beautiful after using it for a week,Positive
+The design looks cheap after using it for a week,Negative
+Performance is smooth and reliable after using it for a week,Positive
+Performance is slow and unreliable after using it for a week,Negative
+Customer service was helpful after using it for a week,Positive
+Customer service was unhelpful after using it for a week,Negative
+It exceeded my expectations after using it for a week,Positive
+It failed to meet my expectations after using it for a week,Negative
+The build quality feels premium after using it for a week,Positive
+The build quality feels weak after using it for a week,Negative
+I would definitely recommend it after using it for a week,Positive
+I would not recommend it after using it for a week,Negative
+Fast delivery and great packaging after using it for a week,Positive
+Delivery was late and packaging was damaged after using it for a week,Negative
+Everything works as advertised after using it for a week,Positive
+It does not work as advertised after using it for a week,Negative
+The display is bright and clear after using it for a week,Positive
+The display is dim and unclear after using it for a week,Negative
+Audio quality is excellent after using it for a week,Positive
+Audio quality is disappointing after using it for a week,Negative
+Easy to use and very convenient after using it for a week,Positive
+Difficult to use and inconvenient after using it for a week,Negative
+A fantastic purchase overall after using it for a week,Positive
+A disappointing purchase overall after using it for a week,Negative
+I am impressed by the results after using it for a week,Positive
+I am unhappy with the results after using it for a week,Negative
+This product is amazing and it feels worth the price,Positive
+This product is terrible and it feels like a waste of money,Negative
+I absolutely love this phone and it feels worth the price,Positive
+I regret buying this phone and it feels like a waste of money,Negative
+Excellent quality and performance and it feels worth the price,Positive
+Poor quality and slow performance and it feels like a waste of money,Negative
+Very happy with my purchase and it feels worth the price,Positive
+Very disappointed with my purchase and it feels like a waste of money,Negative
+The camera is fantastic and it feels worth the price,Positive
+The camera is awful and it feels like a waste of money,Negative
+Battery life is wonderful and it feels worth the price,Positive
+Battery life is extremely poor and it feels like a waste of money,Negative
+Great value for money and it feels worth the price,Positive
+Not worth the money and it feels like a waste of money,Negative
+This is a brilliant product and it feels worth the price,Positive
+This is a frustrating product and it feels like a waste of money,Negative
+I am satisfied with the quality and it feels worth the price,Positive
+The quality is below expectations and it feels like a waste of money,Negative
+Really good experience and it feels worth the price,Positive
+Really bad experience and it feels like a waste of money,Negative
+The product works perfectly and it feels worth the price,Positive
+The product stopped working and it feels like a waste of money,Negative
+Setup was quick and easy and it feels worth the price,Positive
+Setup was confusing and difficult and it feels like a waste of money,Negative
+The design looks beautiful and it feels worth the price,Positive
+The design looks cheap and it feels like a waste of money,Negative
+Performance is smooth and reliable and it feels worth the price,Positive
+Performance is slow and unreliable and it feels like a waste of money,Negative
+Customer service was helpful and it feels worth the price,Positive
+Customer service was unhelpful and it feels like a waste of money,Negative
+It exceeded my expectations and it feels worth the price,Positive
+It failed to meet my expectations and it feels like a waste of money,Negative
+The build quality feels premium and it feels worth the price,Positive
+The build quality feels weak and it feels like a waste of money,Negative
+I would definitely recommend it and it feels worth the price,Positive
+I would not recommend it and it feels like a waste of money,Negative
+Fast delivery and great packaging and it feels worth the price,Positive
+Delivery was late and packaging was damaged and it feels like a waste of money,Negative
+Everything works as advertised and it feels worth the price,Positive
+It does not work as advertised and it feels like a waste of money,Negative
+The display is bright and clear and it feels worth the price,Positive
+The display is dim and unclear and it feels like a waste of money,Negative
+Audio quality is excellent and it feels worth the price,Positive
+Audio quality is disappointing and it feels like a waste of money,Negative
+Easy to use and very convenient and it feels worth the price,Positive
+Difficult to use and inconvenient and it feels like a waste of money,Negative
+A fantastic purchase overall and it feels worth the price,Positive
+A disappointing purchase overall and it feels like a waste of money,Negative
+I am impressed by the results and it feels worth the price,Positive
+I am unhappy with the results and it feels like a waste of money,Negative
+This product is amazing compared with my previous one,Positive
+This product is terrible compared with my previous one,Negative
+I absolutely love this phone compared with my previous one,Positive
+I regret buying this phone compared with my previous one,Negative
+Excellent quality and performance compared with my previous one,Positive
+Poor quality and slow performance compared with my previous one,Negative
+Very happy with my purchase compared with my previous one,Positive
+Very disappointed with my purchase compared with my previous one,Negative
+The camera is fantastic compared with my previous one,Positive
+The camera is awful compared with my previous one,Negative
+Battery life is wonderful compared with my previous one,Positive
+Battery life is extremely poor compared with my previous one,Negative
+Great value for money compared with my previous one,Positive
+Not worth the money compared with my previous one,Negative
+This is a brilliant product compared with my previous one,Positive
+This is a frustrating product compared with my previous one,Negative
+I am satisfied with the quality compared with my previous one,Positive
+The quality is below expectations compared with my previous one,Negative
+Really good experience compared with my previous one,Positive
+Really bad experience compared with my previous one,Negative
+The product works perfectly compared with my previous one,Positive
+The product stopped working compared with my previous one,Negative
+Setup was quick and easy compared with my previous one,Positive
+Setup was confusing and difficult compared with my previous one,Negative
+The design looks beautiful compared with my previous one,Positive
+The design looks cheap compared with my previous one,Negative
+Performance is smooth and reliable compared with my previous one,Positive
+Performance is slow and unreliable compared with my previous one,Negative
+Customer service was helpful compared with my previous one,Positive
+Customer service was unhelpful compared with my previous one,Negative
+It exceeded my expectations compared with my previous one,Positive
+It failed to meet my expectations compared with my previous one,Negative
+The build quality feels premium compared with my previous one,Positive
+The build quality feels weak compared with my previous one,Negative
+I would definitely recommend it compared with my previous one,Positive
+I would not recommend it compared with my previous one,Negative
+Fast delivery and great packaging compared with my previous one,Positive
+Delivery was late and packaging was damaged compared with my previous one,Negative
+Everything works as advertised compared with my previous one,Positive
+It does not work as advertised compared with my previous one,Negative
+The display is bright and clear compared with my previous one,Positive
+The display is dim and unclear compared with my previous one,Negative
+Audio quality is excellent compared with my previous one,Positive
+Audio quality is disappointing compared with my previous one,Negative
+Easy to use and very convenient compared with my previous one,Positive
+Difficult to use and inconvenient compared with my previous one,Negative
+A fantastic purchase overall compared with my previous one,Positive
+A disappointing purchase overall compared with my previous one,Negative
+I am impressed by the results compared with my previous one,Positive
+I am unhappy with the results compared with my previous one,Negative
+This product is amazing and I am pleased with it,Positive
+This product is terrible and I am unhappy with it,Negative
+I absolutely love this phone and I am pleased with it,Positive
+I regret buying this phone and I am unhappy with it,Negative
+Excellent quality and performance and I am pleased with it,Positive
+Poor quality and slow performance and I am unhappy with it,Negative
+Very happy with my purchase and I am pleased with it,Positive
+Very disappointed with my purchase and I am unhappy with it,Negative
+The camera is fantastic and I am pleased with it,Positive
+The camera is awful and I am unhappy with it,Negative
+Battery life is wonderful and I am pleased with it,Positive
+Battery life is extremely poor and I am unhappy with it,Negative
+Great value for money and I am pleased with it,Positive
+Not worth the money and I am unhappy with it,Negative
+This is a brilliant product and I am pleased with it,Positive
+This is a frustrating product and I am unhappy with it,Negative
+I am satisfied with the quality and I am pleased with it,Positive
+The quality is below expectations and I am unhappy with it,Negative
+Really good experience and I am pleased with it,Positive
+Really bad experience and I am unhappy with it,Negative
+The product works perfectly and I am pleased with it,Positive
+The product stopped working and I am unhappy with it,Negative
+Setup was quick and easy and I am pleased with it,Positive
+Setup was confusing and difficult and I am unhappy with it,Negative
+The design looks beautiful and I am pleased with it,Positive
+The design looks cheap and I am unhappy with it,Negative
+Performance is smooth and reliable and I am pleased with it,Positive
+Performance is slow and unreliable and I am unhappy with it,Negative
+Customer service was helpful and I am pleased with it,Positive
+Customer service was unhelpful and I am unhappy with it,Negative
+It exceeded my expectations and I am pleased with it,Positive
+It failed to meet my expectations and I am unhappy with it,Negative
+The build quality feels premium and I am pleased with it,Positive
+The build quality feels weak and I am unhappy with it,Negative
+I would definitely recommend it and I am pleased with it,Positive
+I would not recommend it and I am unhappy with it,Negative
+Fast delivery and great packaging and I am pleased with it,Positive
+Delivery was late and packaging was damaged and I am unhappy with it,Negative
+Everything works as advertised and I am pleased with it,Positive
+It does not work as advertised and I am unhappy with it,Negative
+The display is bright and clear and I am pleased with it,Positive
+The display is dim and unclear and I am unhappy with it,Negative
+Audio quality is excellent and I am pleased with it,Positive
+Audio quality is disappointing and I am unhappy with it,Negative
+Easy to use and very convenient and I am pleased with it,Positive
+Difficult to use and inconvenient and I am unhappy with it,Negative
+A fantastic purchase overall and I am pleased with it,Positive
+A disappointing purchase overall and I am unhappy with it,Negative
+I am impressed by the results and I am pleased with it,Positive
+I am unhappy with the results and I am unhappy with it,Negative
+This product is amazing so far,Positive
+This product is terrible so far,Negative
+I absolutely love this phone so far,Positive
+I regret buying this phone so far,Negative
+Excellent quality and performance so far,Positive
+Poor quality and slow performance so far,Negative
+Very happy with my purchase so far,Positive
+Very disappointed with my purchase so far,Negative
+The camera is fantastic so far,Positive
+The camera is awful so far,Negative
+Battery life is wonderful so far,Positive
+Battery life is extremely poor so far,Negative
+Great value for money so far,Positive
+Not worth the money so far,Negative
+This is a brilliant product so far,Positive
+This is a frustrating product so far,Negative
+I am satisfied with the quality so far,Positive
+The quality is below expectations so far,Negative
+Really good experience so far,Positive
+Really bad experience so far,Negative
+The product works perfectly so far,Positive
+The product stopped working so far,Negative
+Setup was quick and easy so far,Positive
+Setup was confusing and difficult so far,Negative
+The design looks beautiful so far,Positive
+The design looks cheap so far,Negative
+Performance is smooth and reliable so far,Positive
+Performance is slow and unreliable so far,Negative
+Customer service was helpful so far,Positive
+Customer service was unhelpful so far,Negative
+It exceeded my expectations so far,Positive
+It failed to meet my expectations so far,Negative
+The build quality feels premium so far,Positive
+The build quality feels weak so far,Negative
+I would definitely recommend it so far,Positive
+I would not recommend it so far,Negative
+Fast delivery and great packaging so far,Positive
+Delivery was late and packaging was damaged so far,Negative
+Everything works as advertised so far,Positive
+It does not work as advertised so far,Negative
+The display is bright and clear so far,Positive
+The display is dim and unclear so far,Negative
+Audio quality is excellent so far,Positive
+Audio quality is disappointing so far,Negative
+Easy to use and very convenient so far,Positive
+Difficult to use and inconvenient so far,Negative
+A fantastic purchase overall so far,Positive
+A disappointing purchase overall so far,Negative
+I am impressed by the results so far,Positive
+I am unhappy with the results so far,Negative
+This product is amazing after using it for a week,Positive
+This product is terrible after using it for a week,Negative
+I absolutely love this phone after using it for a week,Positive
+I regret buying this phone after using it for a week,Negative
+Excellent quality and performance after using it for a week,Positive
+Poor quality and slow performance after using it for a week,Negative
+Very happy with my purchase after using it for a week,Positive
+Very disappointed with my purchase after using it for a week,Negative
+The camera is fantastic after using it for a week,Positive
+The camera is awful after using it for a week,Negative
+Battery life is wonderful after using it for a week,Positive
+Battery life is extremely poor after using it for a week,Negative
+Great value for money after using it for a week,Positive
+Not worth the money after using it for a week,Negative
+This is a brilliant product after using it for a week,Positive
+This is a frustrating product after using it for a week,Negative
+I am satisfied with the quality after using it for a week,Positive
+The quality is below expectations after using it for a week,Negative
+Really good experience after using it for a week,Positive
+Really bad experience after using it for a week,Negative
+The product works perfectly after using it for a week,Positive
+The product stopped working after using it for a week,Negative
+Setup was quick and easy after using it for a week,Positive
+Setup was confusing and difficult after using it for a week,Negative
+The design looks beautiful after using it for a week,Positive
+The design looks cheap after using it for a week,Negative
+Performance is smooth and reliable after using it for a week,Positive
+Performance is slow and unreliable after using it for a week,Negative
+Customer service was helpful after using it for a week,Positive
+Customer service was unhelpful after using it for a week,Negative
+It exceeded my expectations after using it for a week,Positive
+It failed to meet my expectations after using it for a week,Negative
+The build quality feels premium after using it for a week,Positive
+The build quality feels weak after using it for a week,Negative
+I would definitely recommend it after using it for a week,Positive
+I would not recommend it after using it for a week,Negative
+Fast delivery and great packaging after using it for a week,Positive
+Delivery was late and packaging was damaged after using it for a week,Negative
+Everything works as advertised after using it for a week,Positive
+It does not work as advertised after using it for a week,Negative
+The display is bright and clear after using it for a week,Positive
+The display is dim and unclear after using it for a week,Negative
+Audio quality is excellent after using it for a week,Positive
+Audio quality is disappointing after using it for a week,Negative
+Easy to use and very convenient after using it for a week,Positive
+Difficult to use and inconvenient after using it for a week,Negative
+A fantastic purchase overall after using it for a week,Positive
+A disappointing purchase overall after using it for a week,Negative
+I am impressed by the results after using it for a week,Positive
+I am unhappy with the results after using it for a week,Negative
+This product is amazing and it feels worth the price,Positive
+This product is terrible and it feels like a waste of money,Negative
+I absolutely love this phone and it feels worth the price,Positive
+I regret buying this phone and it feels like a waste of money,Negative
+Excellent quality and performance and it feels worth the price,Positive
+Poor quality and slow performance and it feels like a waste of money,Negative
+Very happy with my purchase and it feels worth the price,Positive
+Very disappointed with my purchase and it feels like a waste of money,Negative
+The camera is fantastic and it feels worth the price,Positive
+The camera is awful and it feels like a waste of money,Negative
+Battery life is wonderful and it feels worth the price,Positive
+Battery life is extremely poor and it feels like a waste of money,Negative
+Great value for money and it feels worth the price,Positive
+Not worth the money and it feels like a waste of money,Negative
+This is a brilliant product and it feels worth the price,Positive
+This is a frustrating product and it feels like a waste of money,Negative
+I am satisfied with the quality and it feels worth the price,Positive
+The quality is below expectations and it feels like a waste of money,Negative
+Really good experience and it feels worth the price,Positive
+Really bad experience and it feels like a waste of money,Negative
+The product works perfectly and it feels worth the price,Positive
+The product stopped working and it feels like a waste of money,Negative
+Setup was quick and easy and it feels worth the price,Positive
+Setup was confusing and difficult and it feels like a waste of money,Negative
+The design looks beautiful and it feels worth the price,Positive
+The design looks cheap and it feels like a waste of money,Negative
+Performance is smooth and reliable and it feels worth the price,Positive
+Performance is slow and unreliable and it feels like a waste of money,Negative
+Customer service was helpful and it feels worth the price,Positive
+Customer service was unhelpful and it feels like a waste of money,Negative
+It exceeded my expectations and it feels worth the price,Positive
+It failed to meet my expectations and it feels like a waste of money,Negative
+The build quality feels premium and it feels worth the price,Positive
+The build quality feels weak and it feels like a waste of money,Negative
+I would definitely recommend it and it feels worth the price,Positive
+I would not recommend it and it feels like a waste of money,Negative
+Fast delivery and great packaging and it feels worth the price,Positive
+Delivery was late and packaging was damaged and it feels like a waste of money,Negative
+Everything works as advertised and it feels worth the price,Positive
+It does not work as advertised and it feels like a waste of money,Negative
+The display is bright and clear and it feels worth the price,Positive
+The display is dim and unclear and it feels like a waste of money,Negative
+Audio quality is excellent and it feels worth the price,Positive
+Audio quality is disappointing and it feels like a waste of money,Negative
+Easy to use and very convenient and it feels worth the price,Positive
+Difficult to use and inconvenient and it feels like a waste of money,Negative
+A fantastic purchase overall and it feels worth the price,Positive
+A disappointing purchase overall and it feels like a waste of money,Negative
+I am impressed by the results and it feels worth the price,Positive
+I am unhappy with the results and it feels like a waste of money,Negative
+This product is amazing compared with my previous one,Positive
+This product is terrible compared with my previous one,Negative
+I absolutely love this phone compared with my previous one,Positive
+I regret buying this phone compared with my previous one,Negative
+Excellent quality and performance compared with my previous one,Positive
+Poor quality and slow performance compared with my previous one,Negative
+Very happy with my purchase compared with my previous one,Positive
+Very disappointed with my purchase compared with my previous one,Negative
+The camera is fantastic compared with my previous one,Positive
+The camera is awful compared with my previous one,Negative
+Battery life is wonderful compared with my previous one,Positive
+Battery life is extremely poor compared with my previous one,Negative
+Great value for money compared with my previous one,Positive
+Not worth the money compared with my previous one,Negative
+This is a brilliant product compared with my previous one,Positive
+This is a frustrating product compared with my previous one,Negative
+I am satisfied with the quality compared with my previous one,Positive
+The quality is below expectations compared with my previous one,Negative
+Really good experience compared with my previous one,Positive
+Really bad experience compared with my previous one,Negative
+The product works perfectly compared with my previous one,Positive
+The product stopped working compared with my previous one,Negative
+Setup was quick and easy compared with my previous one,Positive
+Setup was confusing and difficult compared with my previous one,Negative
+The design looks beautiful compared with my previous one,Positive
+The design looks cheap compared with my previous one,Negative
+Performance is smooth and reliable compared with my previous one,Positive
+Performance is slow and unreliable compared with my previous one,Negative
+Customer service was helpful compared with my previous one,Positive
+Customer service was unhelpful compared with my previous one,Negative
+It exceeded my expectations compared with my previous one,Positive
+It failed to meet my expectations compared with my previous one,Negative
+The build quality feels premium compared with my previous one,Positive
+The build quality feels weak compared with my previous one,Negative
+I would definitely recommend it compared with my previous one,Positive
+I would not recommend it compared with my previous one,Negative
+Fast delivery and great packaging compared with my previous one,Positive
+Delivery was late and packaging was damaged compared with my previous one,Negative
+Everything works as advertised compared with my previous one,Positive
+It does not work as advertised compared with my previous one,Negative
+The display is bright and clear compared with my previous one,Positive
+The display is dim and unclear compared with my previous one,Negative
+Audio quality is excellent compared with my previous one,Positive
+Audio quality is disappointing compared with my previous one,Negative
+Easy to use and very convenient compared with my previous one,Positive
+Difficult to use and inconvenient compared with my previous one,Negative
+A fantastic purchase overall compared with my previous one,Positive
+A disappointing purchase overall compared with my previous one,Negative
+I am impressed by the results compared with my previous one,Positive
+I am unhappy with the results compared with my previous one,Negative
+This product is amazing and I am pleased with it,Positive
+This product is terrible and I am unhappy with it,Negative
+I absolutely love this phone and I am pleased with it,Positive
+I regret buying this phone and I am unhappy with it,Negative
+Excellent quality and performance and I am pleased with it,Positive
+Poor quality and slow performance and I am unhappy with it,Negative
+Very happy with my purchase and I am pleased with it,Positive
+Very disappointed with my purchase and I am unhappy with it,Negative
+The camera is fantastic and I am pleased with it,Positive
+The camera is awful and I am unhappy with it,Negative
+Battery life is wonderful and I am pleased with it,Positive
+Battery life is extremely poor and I am unhappy with it,Negative
+Great value for money and I am pleased with it,Positive
+Not worth the money and I am unhappy with it,Negative
+This is a brilliant product and I am pleased with it,Positive
+This is a frustrating product and I am unhappy with it,Negative
+I am satisfied with the quality and I am pleased with it,Positive
+The quality is below expectations and I am unhappy with it,Negative
+Really good experience and I am pleased with it,Positive
+Really bad experience and I am unhappy with it,Negative
+The product works perfectly and I am pleased with it,Positive
+The product stopped working and I am unhappy with it,Negative
+Setup was quick and easy and I am pleased with it,Positive
+Setup was confusing and difficult and I am unhappy with it,Negative
+The design looks beautiful and I am pleased with it,Positive
+The design looks cheap and I am unhappy with it,Negative
+Performance is smooth and reliable and I am pleased with it,Positive
+Performance is slow and unreliable and I am unhappy with it,Negative
+Customer service was helpful and I am pleased with it,Positive
+Customer service was unhelpful and I am unhappy with it,Negative
+It exceeded my expectations and I am pleased with it,Positive
+It failed to meet my expectations and I am unhappy with it,Negative
+The build quality feels premium and I am pleased with it,Positive
+The build quality feels weak and I am unhappy with it,Negative
+I would definitely recommend it and I am pleased with it,Positive
+I would not recommend it and I am unhappy with it,Negative
+Fast delivery and great packaging and I am pleased with it,Positive
+Delivery was late and packaging was damaged and I am unhappy with it,Negative
+Everything works as advertised and I am pleased with it,Positive
+It does not work as advertised and I am unhappy with it,Negative
+The display is bright and clear and I am pleased with it,Positive
+The display is dim and unclear and I am unhappy with it,Negative
+Audio quality is excellent and I am pleased with it,Positive
+Audio quality is disappointing and I am unhappy with it,Negative
+Easy to use and very convenient and I am pleased with it,Positive
+Difficult to use and inconvenient and I am unhappy with it,Negative
+A fantastic purchase overall and I am pleased with it,Positive
+A disappointing purchase overall and I am unhappy with it,Negative
+I am impressed by the results and I am pleased with it,Positive
+I am unhappy with the results and I am unhappy with it,Negative
+This product is amazing so far,Positive
+This product is terrible so far,Negative
+I absolutely love this phone so far,Positive
+I regret buying this phone so far,Negative
+Excellent quality and performance so far,Positive
+Poor quality and slow performance so far,Negative
+Very happy with my purchase so far,Positive
+Very disappointed with my purchase so far,Negative
+The camera is fantastic so far,Positive
+The camera is awful so far,Negative
+Battery life is wonderful so far,Positive
+Battery life is extremely poor so far,Negative
+Great value for money so far,Positive
+Not worth the money so far,Negative
+This is a brilliant product so far,Positive
+This is a frustrating product so far,Negative
+I am satisfied with the quality so far,Positive
+The quality is below expectations so far,Negative
+Really good experience so far,Positive
+Really bad experience so far,Negative
+The product works perfectly so far,Positive
+The product stopped working so far,Negative
+Setup was quick and easy so far,Positive
+Setup was confusing and difficult so far,Negative
+The design looks beautiful so far,Positive
+The design looks cheap so far,Negative
+Performance is smooth and reliable so far,Positive
+Performance is slow and unreliable so far,Negative
+Customer service was helpful so far,Positive
+Customer service was unhelpful so far,Negative
+It exceeded my expectations so far,Positive
+It failed to meet my expectations so far,Negative
+The build quality feels premium so far,Positive
+The build quality feels weak so far,Negative
+I would definitely recommend it so far,Positive
+I would not recommend it so far,Negative
+Fast delivery and great packaging so far,Positive
+Delivery was late and packaging was damaged so far,Negative
+Everything works as advertised so far,Positive
+It does not work as advertised so far,Negative
+The display is bright and clear so far,Positive
+The display is dim and unclear so far,Negative
+Audio quality is excellent so far,Positive
+Audio quality is disappointing so far,Negative
+Easy to use and very convenient so far,Positive
+Difficult to use and inconvenient so far,Negative
+A fantastic purchase overall so far,Positive
+A disappointing purchase overall so far,Negative
+I am impressed by the results so far,Positive
+I am unhappy with the results so far,Negative
+This product is amazing after using it for a week,Positive
+This product is terrible after using it for a week,Negative
+I absolutely love this phone after using it for a week,Positive
+I regret buying this phone after using it for a week,Negative
+Excellent quality and performance after using it for a week,Positive
+Poor quality and slow performance after using it for a week,Negative
+Very happy with my purchase after using it for a week,Positive
+Very disappointed with my purchase after using it for a week,Negative
+The camera is fantastic after using it for a week,Positive
+The camera is awful after using it for a week,Negative
+Battery life is wonderful after using it for a week,Positive
+Battery life is extremely poor after using it for a week,Negative
+Great value for money after using it for a week,Positive
+Not worth the money after using it for a week,Negative
+This is a brilliant product after using it for a week,Positive
+This is a frustrating product after using it for a week,Negative
+I am satisfied with the quality after using it for a week,Positive
+The quality is below expectations after using it for a week,Negative
+Really good experience after using it for a week,Positive
+Really bad experience after using it for a week,Negative
+The product works perfectly after using it for a week,Positive
+The product stopped working after using it for a week,Negative
+Setup was quick and easy after using it for a week,Positive
+Setup was confusing and difficult after using it for a week,Negative
+The design looks beautiful after using it for a week,Positive
+The design looks cheap after using it for a week,Negative
+Performance is smooth and reliable after using it for a week,Positive
+Performance is slow and unreliable after using it for a week,Negative
+Customer service was helpful after using it for a week,Positive
+Customer service was unhelpful after using it for a week,Negative
+It exceeded my expectations after using it for a week,Positive
+It failed to meet my expectations after using it for a week,Negative
+The build quality feels premium after using it for a week,Positive
+The build quality feels weak after using it for a week,Negative
+I would definitely recommend it after using it for a week,Positive
+I would not recommend it after using it for a week,Negative
+Fast delivery and great packaging after using it for a week,Positive
+Delivery was late and packaging was damaged after using it for a week,Negative
+Everything works as advertised after using it for a week,Positive
+It does not work as advertised after using it for a week,Negative
+The display is bright and clear after using it for a week,Positive
+The display is dim and unclear after using it for a week,Negative
+Audio quality is excellent after using it for a week,Positive
+Audio quality is disappointing after using it for a week,Negative
+Easy to use and very convenient after using it for a week,Positive
+Difficult to use and inconvenient after using it for a week,Negative
+A fantastic purchase overall after using it for a week,Positive
+A disappointing purchase overall after using it for a week,Negative
+I am impressed by the results after using it for a week,Positive
+I am unhappy with the results after using it for a week,Negative
+This product is amazing and it feels worth the price,Positive
+This product is terrible and it feels like a waste of money,Negative
+I absolutely love this phone and it feels worth the price,Positive
+I regret buying this phone and it feels like a waste of money,Negative
+Excellent quality and performance and it feels worth the price,Positive
+Poor quality and slow performance and it feels like a waste of money,Negative
+Very happy with my purchase and it feels worth the price,Positive
+Very disappointed with my purchase and it feels like a waste of money,Negative
+The camera is fantastic and it feels worth the price,Positive
+The camera is awful and it feels like a waste of money,Negative
+Battery life is wonderful and it feels worth the price,Positive
+Battery life is extremely poor and it feels like a waste of money,Negative
+Great value for money and it feels worth the price,Positive
+Not worth the money and it feels like a waste of money,Negative
+This is a brilliant product and it feels worth the price,Positive
+This is a frustrating product and it feels like a waste of money,Negative
+I am satisfied with the quality and it feels worth the price,Positive
+The quality is below expectations and it feels like a waste of money,Negative
+Really good experience and it feels worth the price,Positive
+Really bad experience and it feels like a waste of money,Negative
+The product works perfectly and it feels worth the price,Positive
+The product stopped working and it feels like a waste of money,Negative
+Setup was quick and easy and it feels worth the price,Positive
+Setup was confusing and difficult and it feels like a waste of money,Negative
+The design looks beautiful and it feels worth the price,Positive
+The design looks cheap and it feels like a waste of money,Negative
+Performance is smooth and reliable and it feels worth the price,Positive
+Performance is slow and unreliable and it feels like a waste of money,Negative
+Customer service was helpful and it feels worth the price,Positive
+Customer service was unhelpful and it feels like a waste of money,Negative
+It exceeded my expectations and it feels worth the price,Positive
+It failed to meet my expectations and it feels like a waste of money,Negative
+The build quality feels premium and it feels worth the price,Positive
+The build quality feels weak and it feels like a waste of money,Negative
+I would definitely recommend it and it feels worth the price,Positive
+I would not recommend it and it feels like a waste of money,Negative
+Fast delivery and great packaging and it feels worth the price,Positive
+Delivery was late and packaging was damaged and it feels like a waste of money,Negative
+Everything works as advertised and it feels worth the price,Positive
+It does not work as advertised and it feels like a waste of money,Negative
+The display is bright and clear and it feels worth the price,Positive
+The display is dim and unclear and it feels like a waste of money,Negative
+Audio quality is excellent and it feels worth the price,Positive
+Audio quality is disappointing and it feels like a waste of money,Negative
+Easy to use and very convenient and it feels worth the price,Positive
+Difficult to use and inconvenient and it feels like a waste of money,Negative
+A fantastic purchase overall and it feels worth the price,Positive
+A disappointing purchase overall and it feels like a waste of money,Negative
+I am impressed by the results and it feels worth the price,Positive
+I am unhappy with the results and it feels like a waste of money,Negative
+This product is amazing compared with my previous one,Positive
+This product is terrible compared with my previous one,Negative
+I absolutely love this phone compared with my previous one,Positive
+I regret buying this phone compared with my previous one,Negative
+Excellent quality and performance compared with my previous one,Positive
+Poor quality and slow performance compared with my previous one,Negative
+Very happy with my purchase compared with my previous one,Positive
+Very disappointed with my purchase compared with my previous one,Negative
+The camera is fantastic compared with my previous one,Positive
+The camera is awful compared with my previous one,Negative
+Battery life is wonderful compared with my previous one,Positive
+Battery life is extremely poor compared with my previous one,Negative
+Great value for money compared with my previous one,Positive
+Not worth the money compared with my previous one,Negative
+This is a brilliant product compared with my previous one,Positive
+This is a frustrating product compared with my previous one,Negative
+I am satisfied with the quality compared with my previous one,Positive
+The quality is below expectations compared with my previous one,Negative
+Really good experience compared with my previous one,Positive
+Really bad experience compared with my previous one,Negative
+The product works perfectly compared with my previous one,Positive
+The product stopped working compared with my previous one,Negative
+Setup was quick and easy compared with my previous one,Positive
+Setup was confusing and difficult compared with my previous one,Negative
+The design looks beautiful compared with my previous one,Positive
+The design looks cheap compared with my previous one,Negative
+Performance is smooth and reliable compared with my previous one,Positive
+Performance is slow and unreliable compared with my previous one,Negative
+Customer service was helpful compared with my previous one,Positive
+Customer service was unhelpful compared with my previous one,Negative
+It exceeded my expectations compared with my previous one,Positive
+It failed to meet my expectations compared with my previous one,Negative
+The build quality feels premium compared with my previous one,Positive
+The build quality feels weak compared with my previous one,Negative
+I would definitely recommend it compared with my previous one,Positive
+I would not recommend it compared with my previous one,Negative
+Fast delivery and great packaging compared with my previous one,Positive
+Delivery was late and packaging was damaged compared with my previous one,Negative
+Everything works as advertised compared with my previous one,Positive
+It does not work as advertised compared with my previous one,Negative
+The display is bright and clear compared with my previous one,Positive
+The display is dim and unclear compared with my previous one,Negative
+Audio quality is excellent compared with my previous one,Positive
+Audio quality is disappointing compared with my previous one,Negative
+Easy to use and very convenient compared with my previous one,Positive
+Difficult to use and inconvenient compared with my previous one,Negative
+A fantastic purchase overall compared with my previous one,Positive
+A disappointing purchase overall compared with my previous one,Negative
+I am impressed by the results compared with my previous one,Positive
+I am unhappy with the results compared with my previous one,Negative
+This product is amazing and I am pleased with it,Positive
+This product is terrible and I am unhappy with it,Negative
+I absolutely love this phone and I am pleased with it,Positive
+I regret buying this phone and I am unhappy with it,Negative
+Excellent quality and performance and I am pleased with it,Positive
+Poor quality and slow performance and I am unhappy with it,Negative
+Very happy with my purchase and I am pleased with it,Positive
+Very disappointed with my purchase and I am unhappy with it,Negative
+The camera is fantastic and I am pleased with it,Positive
+The camera is awful and I am unhappy with it,Negative
+Battery life is wonderful and I am pleased with it,Positive
+Battery life is extremely poor and I am unhappy with it,Negative
+Great value for money and I am pleased with it,Positive
+Not worth the money and I am unhappy with it,Negative
+This is a brilliant product and I am pleased with it,Positive
+This is a frustrating product and I am unhappy with it,Negative
+I am satisfied with the quality and I am pleased with it,Positive
+The quality is below expectations and I am unhappy with it,Negative
+Really good experience and I am pleased with it,Positive
+Really bad experience and I am unhappy with it,Negative
+The product works perfectly and I am pleased with it,Positive
+The product stopped working and I am unhappy with it,Negative
+Setup was quick and easy and I am pleased with it,Positive
+Setup was confusing and difficult and I am unhappy with it,Negative
+The design looks beautiful and I am pleased with it,Positive
+The design looks cheap and I am unhappy with it,Negative
+Performance is smooth and reliable and I am pleased with it,Positive
+Performance is slow and unreliable and I am unhappy with it,Negative
+Customer service was helpful and I am pleased with it,Positive
+Customer service was unhelpful and I am unhappy with it,Negative
+It exceeded my expectations and I am pleased with it,Positive
+It failed to meet my expectations and I am unhappy with it,Negative
+The build quality feels premium and I am pleased with it,Positive
+The build quality feels weak and I am unhappy with it,Negative
+I would definitely recommend it and I am pleased with it,Positive
+I would not recommend it and I am unhappy with it,Negative
+Fast delivery and great packaging and I am pleased with it,Positive
+Delivery was late and packaging was damaged and I am unhappy with it,Negative
+Everything works as advertised and I am pleased with it,Positive
+It does not work as advertised and I am unhappy with it,Negative
+The display is bright and clear and I am pleased with it,Positive
+The display is dim and unclear and I am unhappy with it,Negative
+Audio quality is excellent and I am pleased with it,Positive
+Audio quality is disappointing and I am unhappy with it,Negative
+Easy to use and very convenient and I am pleased with it,Positive
+Difficult to use and inconvenient and I am unhappy with it,Negative
+A fantastic purchase overall and I am pleased with it,Positive
+A disappointing purchase overall and I am unhappy with it,Negative
+I am impressed by the results and I am pleased with it,Positive
+I am unhappy with the results and I am unhappy with it,Negative
+This product is amazing so far,Positive
+This product is terrible so far,Negative
+I absolutely love this phone so far,Positive
+I regret buying this phone so far,Negative
+Excellent quality and performance so far,Positive
+Poor quality and slow performance so far,Negative
+Very happy with my purchase so far,Positive
+Very disappointed with my purchase so far,Negative
+The camera is fantastic so far,Positive
+The camera is awful so far,Negative
+Battery life is wonderful so far,Positive
+Battery life is extremely poor so far,Negative
+Great value for money so far,Positive
+Not worth the money so far,Negative
+This is a brilliant product so far,Positive
+This is a frustrating product so far,Negative
+I am satisfied with the quality so far,Positive
+The quality is below expectations so far,Negative
+Really good experience so far,Positive
+Really bad experience so far,Negative
+The product works perfectly so far,Positive
+The product stopped working so far,Negative
+Setup was quick and easy so far,Positive
+Setup was confusing and difficult so far,Negative
+The design looks beautiful so far,Positive
+The design looks cheap so far,Negative
+Performance is smooth and reliable so far,Positive
+Performance is slow and unreliable so far,Negative
+Customer service was helpful so far,Positive
+Customer service was unhelpful so far,Negative
+It exceeded my expectations so far,Positive
+It failed to meet my expectations so far,Negative
+The build quality feels premium so far,Positive
+The build quality feels weak so far,Negative
+I would definitely recommend it so far,Positive
+I would not recommend it so far,Negative
+Fast delivery and great packaging so far,Positive
+Delivery was late and packaging was damaged so far,Negative
+Everything works as advertised so far,Positive
+It does not work as advertised so far,Negative
+The display is bright and clear so far,Positive
+The display is dim and unclear so far,Negative
+Audio quality is excellent so far,Positive
+Audio quality is disappointing so far,Negative
+Easy to use and very convenient so far,Positive
+Difficult to use and inconvenient so far,Negative
+A fantastic purchase overall so far,Positive
+A disappointing purchase overall so far,Negative
+I am impressed by the results so far,Positive
+I am unhappy with the results so far,Negative
+This product is amazing after using it for a week,Positive
+This product is terrible after using it for a week,Negative
+I absolutely love this phone after using it for a week,Positive
+I regret buying this phone after using it for a week,Negative
+Excellent quality and performance after using it for a week,Positive
+Poor quality and slow performance after using it for a week,Negative
+Very happy with my purchase after using it for a week,Positive
+Very disappointed with my purchase after using it for a week,Negative
+The camera is fantastic after using it for a week,Positive
+The camera is awful after using it for a week,Negative
+Battery life is wonderful after using it for a week,Positive
+Battery life is extremely poor after using it for a week,Negative
+Great value for money after using it for a week,Positive
+Not worth the money after using it for a week,Negative
+This is a brilliant product after using it for a week,Positive
+This is a frustrating product after using it for a week,Negative
+I am satisfied with the quality after using it for a week,Positive
+The quality is below expectations after using it for a week,Negative
+Really good experience after using it for a week,Positive
+Really bad experience after using it for a week,Negative
+The product works perfectly after using it for a week,Positive
+The product stopped working after using it for a week,Negative
+Setup was quick and easy after using it for a week,Positive
+Setup was confusing and difficult after using it for a week,Negative
+The design looks beautiful after using it for a week,Positive
+The design looks cheap after using it for a week,Negative
+Performance is smooth and reliable after using it for a week,Positive
+Performance is slow and unreliable after using it for a week,Negative
+Customer service was helpful after using it for a week,Positive
+Customer service was unhelpful after using it for a week,Negative
+It exceeded my expectations after using it for a week,Positive
+It failed to meet my expectations after using it for a week,Negative
+The build quality feels premium after using it for a week,Positive
+The build quality feels weak after using it for a week,Negative
+I would definitely recommend it after using it for a week,Positive
+I would not recommend it after using it for a week,Negative
+Fast delivery and great packaging after using it for a week,Positive
+Delivery was late and packaging was damaged after using it for a week,Negative
+Everything works as advertised after using it for a week,Positive
+It does not work as advertised after using it for a week,Negative
+The display is bright and clear after using it for a week,Positive
+The display is dim and unclear after using it for a week,Negative
+Audio quality is excellent after using it for a week,Positive
+Audio quality is disappointing after using it for a week,Negative
+Easy to use and very convenient after using it for a week,Positive
+Difficult to use and inconvenient after using it for a week,Negative
+A fantastic purchase overall after using it for a week,Positive
+A disappointing purchase overall after using it for a week,Negative
+I am impressed by the results after using it for a week,Positive
+I am unhappy with the results after using it for a week,Negative
+This product is amazing and it feels worth the price,Positive
+This product is terrible and it feels like a waste of money,Negative
+I absolutely love this phone and it feels worth the price,Positive
+I regret buying this phone and it feels like a waste of money,Negative
+Excellent quality and performance and it feels worth the price,Positive
+Poor quality and slow performance and it feels like a waste of money,Negative
+Very happy with my purchase and it feels worth the price,Positive
+Very disappointed with my purchase and it feels like a waste of money,Negative
+The camera is fantastic and it feels worth the price,Positive
+The camera is awful and it feels like a waste of money,Negative
+Battery life is wonderful and it feels worth the price,Positive
+Battery life is extremely poor and it feels like a waste of money,Negative
+Great value for money and it feels worth the price,Positive
+Not worth the money and it feels like a waste of money,Negative
+This is a brilliant product and it feels worth the price,Positive
+This is a frustrating product and it feels like a waste of money,Negative
+I am satisfied with the quality and it feels worth the price,Positive
+The quality is below expectations and it feels like a waste of money,Negative
+Really good experience and it feels worth the price,Positive
+Really bad experience and it feels like a waste of money,Negative
+The product works perfectly and it feels worth the price,Positive
+The product stopped working and it feels like a waste of money,Negative
+Setup was quick and easy and it feels worth the price,Positive
+Setup was confusing and difficult and it feels like a waste of money,Negative
+The design looks beautiful and it feels worth the price,Positive
+The design looks cheap and it feels like a waste of money,Negative
+Performance is smooth and reliable and it feels worth the price,Positive
+Performance is slow and unreliable and it feels like a waste of money,Negative
+Customer service was helpful and it feels worth the price,Positive
+Customer service was unhelpful and it feels like a waste of money,Negative
+It exceeded my expectations and it feels worth the price,Positive
+It failed to meet my expectations and it feels like a waste of money,Negative
+The build quality feels premium and it feels worth the price,Positive
+The build quality feels weak and it feels like a waste of money,Negative
+I would definitely recommend it and it feels worth the price,Positive
+I would not recommend it and it feels like a waste of money,Negative
+Fast delivery and great packaging and it feels worth the price,Positive
+Delivery was late and packaging was damaged and it feels like a waste of money,Negative
+Everything works as advertised and it feels worth the price,Positive
+It does not work as advertised and it feels like a waste of money,Negative
+The display is bright and clear and it feels worth the price,Positive
+The display is dim and unclear and it feels like a waste of money,Negative
+Audio quality is excellent and it feels worth the price,Positive
+Audio quality is disappointing and it feels like a waste of money,Negative
+Easy to use and very convenient and it feels worth the price,Positive
+Difficult to use and inconvenient and it feels like a waste of money,Negative
+A fantastic purchase overall and it feels worth the price,Positive
+A disappointing purchase overall and it feels like a waste of money,Negative
+I am impressed by the results and it feels worth the price,Positive
+I am unhappy with the results and it feels like a waste of money,Negative
