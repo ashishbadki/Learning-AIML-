@@ -1,0 +1,19 @@
+Semantic Word Similarity Analyzer
+
+Objective: Python program banana jo words ke embeddings generate kare aur similar words identify kare.
+
+Technology:
+- Python
+- Gensim
+- Word2Vec
+- NumPy
+- Cosine Similarity
+
+Input: king
+
+Expected output:
+Similar words:
+queen
+prince
+royal
+monarch
