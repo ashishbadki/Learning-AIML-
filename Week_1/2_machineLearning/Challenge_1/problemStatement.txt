@@ -1,0 +1,7 @@
+Challenge 1: Beginner — Modify the Dataset
+Easy
+- Study hours ke saath sleep hours add karo.
+- Dataset mein minimum 30 students rakho.
+- Model retrain karo.
+- Prediction compare karo.
+Expected learning: Features aur training.

@@ -1,15 +1,3 @@
-# Challenge 2: Student Eligibility System
-# Intermediate
-
-# Build a rule-based college eligibility checker.
-
-# Rules:
-# - Attendance must be at least 75%.
-# - Marks must be at least 40%.
-# - Both conditions satisfied → Eligible.
-# - Otherwise → Not Eligible.
-# Bonus: Display the exact reason for rejection.
-
 def check_eligibility(attendance, marks):
     if attendance < 75 and marks < 40:
         return "Not Eligible: Attendance is below 75% and Marks are below 40%."

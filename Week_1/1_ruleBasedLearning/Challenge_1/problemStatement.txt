@@ -1,0 +1,10 @@
+Challenge 1: Temperature Expert System
+Easy
+
+Create a Python system that classifies temperature.
+Requirements:
+- Temperature above 35 → Hot.
+- Temperature 25–35 → Warm.
+- Temperature 15–24 → Pleasant.
+- Temperature below 15 → Cold.
+- Take temperature from the user.

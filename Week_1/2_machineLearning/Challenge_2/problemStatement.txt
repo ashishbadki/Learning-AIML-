@@ -1,0 +1,7 @@
+Challenge 2: Intermediate — Compare ML Models
+Medium
+- Linear Regression use karo.
+- Decision Tree Regressor use karo.
+- Random Forest Regressor use karo.
+- Sabke MAE aur R² compare karo.
+Expected learning: Different algorithms, model evaluation.
