@@ -1,0 +1,13 @@
+Build Your Own Mini NLP Engine
+Hands-on Challenge
+Ab hum ek small NLP system banayenge.
+
+Project name: Mini NLP Sentiment Analyzer
+
+Is project mein hum implement karenge:
+1. Text preprocessing.
+2. Tokenization.
+3. Dictionary-based sentiment detection.
+4. Negation handling.
+5. Simple pattern matching.
+6. Sentence classification.

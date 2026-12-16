@@ -1,0 +1,17 @@
+Upgrade Challenge: Make It a Machine Learning NLP System
+Intermediate Challenge
+Ab dictionary-based NLP se aage badho.
+
+Tumhara next objective hai Naive Bayes Sentiment Classifier banana.
+
+Iske liye scikit-learn use karo.
+
+Tumhe implement karna hai:
+1. Customer reviews ka dataset collect karo.
+2. Reviews ko Positive / Negative labels do.
+3. Train-test split karo.
+4. Text ko TF-IDF vectors mein convert karo.
+5. Multinomial Naive Bayes train karo.
+6. Predictions generate karo.
+7. Accuracy, precision, recall aur F1-score calculate karo.
+8. Dictionary-based aur ML-based approach compare karo.
