@@ -1,0 +1,798 @@
+PHASE 0 — Professional Software Engineering
+Duration: Months 1–3
+
+Goal: Become an excellent Python engineer who can work inside large codebases.
+0.1 Python mastery
+- Core syntax, data types and control flow.
+- Functions, closures and scope.
+- Iterators, generators and comprehensions.
+- OOP, inheritance and composition.
+- Decorators and context managers.
+- Type hints, generics and protocols.
+- Dataclasses and Pydantic.
+- Asyncio and concurrency.
+- Threading and multiprocessing.
+- Memory management and garbage collection.
+- Profiling and optimization.
+- Packaging, virtual environments and dependency management.
+0.2 Computer science fundamentals
+- DSA and complexity analysis.
+- Arrays, linked lists, trees and graphs.
+- Hash maps, heaps, stacks and queues.
+- Sorting, searching and recursion.
+- Dynamic programming.
+- Operating systems.
+- CPU scheduling and memory management.
+- Threads, processes and synchronization.
+- Networking, HTTP, TCP/IP, DNS.
+- SQL, transactions and indexing.
+- Linux, shell scripting and Git.
+0.3 Professional engineering
+- SOLID principles.
+- Clean architecture.
+- Design patterns.
+- Pytest.
+- Unit, integration and end-to-end testing.
+- Debugging and logging.
+- REST APIs and FastAPI.
+- Docker.
+- CI/CD.
+- Security fundamentals.
+Projects
+1. Production-style Python package.
+2. Async API service.
+3. Large CSV processing engine.
+4. Configuration and validation framework.
+5. FastAPI application with authentication and tests.
+Milestone: You can independently design, implement, test and debug a Python application.
+PHASE 1 — Mathematics and Scientific Computing
+Duration: Months 4–6
+
+Goal: Understand the mathematics behind AI rather than blindly using libraries.
+1.1 Linear algebra
+- Vectors and matrices.
+- Matrix multiplication.
+- Dot products.
+- Vector spaces.
+- Basis and dimension.
+- Linear transformations.
+- Orthogonality.
+- Eigenvalues and eigenvectors.
+- Singular Value Decomposition.
+- Matrix norms.
+- PCA.
+1.2 Calculus
+- Limits and continuity.
+- Differentiation.
+- Partial derivatives.
+- Chain rule.
+- Gradients.
+- Jacobians.
+- Hessians.
+- Multivariable calculus.
+- Automatic differentiation.
+1.3 Probability and statistics
+- Probability axioms.
+- Conditional probability.
+- Bayes theorem.
+- Random variables.
+- Distributions.
+- Expected value and variance.
+- Covariance and correlation.
+- Sampling.
+- Confidence intervals.
+- Hypothesis testing.
+- Maximum Likelihood Estimation.
+- Bayesian inference.
+1.4 Information theory
+- Entropy.
+- Cross entropy.
+- KL divergence.
+- Mutual information.
+- Information gain.
+- Compression and coding.
+1.5 Optimization
+- Gradient descent.
+- SGD.
+- Convex optimization.
+- Constrained optimization.
+- Lagrange multipliers.
+- Regularization.
+- Numerical stability.
+Projects
+- Linear algebra library using NumPy.
+- PCA from scratch.
+- Gradient descent from scratch.
+- Logistic regression from scratch.
+- Backpropagation mathematics notebook.
+Milestone: You can derive the gradient of a simple neural network manually and verify it numerically.
+PHASE 2 — Complete Classical Machine Learning
+Duration: Months 7–9
+
+Your existing algorithm knowledge gives you a head start, but you must move from knowing algorithms to understanding their assumptions and limitations.
+2.1 Supervised learning
+- Linear regression.
+- Polynomial regression.
+- Logistic regression.
+- KNN.
+- Naive Bayes.
+- SVM.
+- Decision trees.
+- Random forests.
+- Gradient boosting.
+- XGBoost, LightGBM, CatBoost.
+2.2 Unsupervised learning
+- K-Means.
+- Hierarchical clustering.
+- DBSCAN.
+- Gaussian Mixture Models.
+- PCA.
+- ICA.
+- t-SNE.
+- UMAP.
+- Anomaly detection.
+2.3 Advanced ML concepts
+- Bias-variance tradeoff.
+- Regularization.
+- Feature selection.
+- Feature engineering.
+- Missing data.
+- Data leakage.
+- Cross-validation.
+- Hyperparameter optimization.
+- Model calibration.
+- Interpretability.
+- Causal inference fundamentals.
+2.4 Specialized ML
+- Time-series forecasting.
+- Recommendation systems.
+- Ranking algorithms.
+- Graph machine learning.
+- Survival analysis.
+- Imbalanced learning.
+Projects
+1. Customer churn prediction.
+2. Fraud detection.
+3. Recommendation engine.
+4. Time-series forecasting.
+5. Graph-based fraud detection.
+Stand-out challenge: Compare several algorithms under identical evaluation conditions and publish an experiment report explaining why the best-performing model wins.
+PHASE 3 — Deep Learning Engineering
+Duration: Months 10–13
+3.1 Neural network fundamentals
+- Perceptron.
+- MLP.
+- Neurons, weights and biases.
+- Forward propagation.
+- Loss functions.
+- Backpropagation.
+- Chain rule.
+- Activation functions.
+- Weight initialization.
+- Vanishing and exploding gradients.
+3.2 Optimization
+- SGD.
+- Momentum.
+- RMSProp.
+- Adam.
+- AdamW.
+- Learning-rate schedulers.
+- Warm-up.
+- Gradient clipping.
+- Weight decay.
+- Gradient accumulation.
+3.3 PyTorch mastery
+- Tensors and tensor operations.
+- Broadcasting.
+- Autograd.
+- Computational graphs.
+- nn.Module.
+- Custom layers.
+- Dataset and DataLoader.
+- Custom training loops.
+- GPU computation.
+- Mixed precision.
+- Model checkpointing.
+- Distributed training introduction.
+- Profiling and debugging.
+3.4 Neural architectures
+- MLP.
+- CNN.
+- LeNet.
+- AlexNet.
+- VGG.
+- ResNet.
+- DenseNet.
+- RNN.
+- LSTM.
+- GRU.
+- Encoder-decoder networks.
+- Attention.
+3.5 Generalization
+- Dropout.
+- BatchNorm.
+- LayerNorm.
+- Data augmentation.
+- Early stopping.
+- Regularization.
+- Transfer learning.
+Projects
+- NumPy neural network framework.
+- MNIST classifier.
+- CIFAR-10 image classifier.
+- Custom ResNet implementation.
+- Image classification transfer-learning pipeline.
+Milestone: Build, train and debug neural networks without relying entirely on prebuilt training abstractions.
+PHASE 4 — Complete AI Modalities: NLP, Vision, Speech and Multimodal
+Duration: Months 14–17
+
+This is an important addition to your original roadmap. AI is much larger than LLMs.
+
+
+4.1 Natural Language Processing
+- Text preprocessing and tokenization.
+- Bag of Words and TF-IDF.
+- Word2Vec, GloVe and FastText.
+- Word embeddings.
+- Sequence modelling.
+- Named Entity Recognition.
+- Text classification.
+- Semantic similarity.
+- Machine translation.
+- Language modelling.
+
+
+
+
+4.2 Computer Vision
+- Image processing.
+- Image classification.
+- Object detection.
+- Image segmentation.
+- YOLO.
+- Faster R-CNN.
+- U-Net.
+- Vision Transformers.
+- Self-supervised vision.
+- Image generation.
+
+
+
+
+4.3 Speech and Audio AI
+- Digital signal processing.
+- Fourier transform.
+- Spectrograms.
+- Mel-frequency cepstral coefficients.
+- Speech recognition.
+- Text-to-speech.
+- Speaker recognition.
+- Audio classification.
+- Audio-language models.
+
+
+
+
+4.4 Multimodal AI
+- Vision-language models.
+- Image-text alignment.
+- Contrastive learning.
+- CLIP.
+- Image captioning.
+- Visual question answering.
+- Audio-text models.
+- Video understanding.
+- Multimodal embeddings.
+
+
+
+Projects
+- Semantic search engine.
+- Image detection system.
+- Speech-to-text application.
+- Image captioning system.
+- Vision-language question-answering application.
+Milestone: Understand how different modalities represent information and how they can be combined.
+PHASE 5 — Transformers and Foundation Models
+Duration: Months 18–20
+5.1 Attention
+- Query, Key, Value.
+- Dot-product attention.
+- Scaled dot-product attention.
+- Softmax.
+- Self-attention.
+- Cross-attention.
+- Multi-head attention.
+- Causal masking.
+- Positional embeddings.
+- RoPE.
+5.2 Transformer internals
+- Encoder and decoder.
+- Feed-forward networks.
+- Residual connections.
+- LayerNorm.
+- RMSNorm.
+- Embeddings.
+- KV cache.
+- Causal language modelling.
+- Pre-norm and post-norm.
+- Attention complexity.
+5.3 Language modelling
+- Tokenization.
+- BPE.
+- SentencePiece.
+- Next-token prediction.
+- Context windows.
+- Perplexity.
+- Temperature.
+- Top-K and Top-P sampling.
+- Hallucination.
+- Inference.
+5.4 Architecture families
+- BERT.
+- GPT.
+- T5.
+- Llama.
+- Qwen.
+- Gemma.
+- DeepSeek.
+- Mixture of Experts.
+- Vision Transformers.
+- Multimodal foundation models.
+Projects
+1. Self-attention from scratch.
+2. Transformer from scratch.
+3. Miniature GPT.
+4. Custom tokenizer.
+5. Small language model trained on your own dataset.
+Milestone: Explain the complete data flow of a Transformer, from tokens to next-token probabilities.
+PHASE 6 — Foundation Model Training and Post-Training
+Duration: Months 21–23
+6.1 Data engineering for foundation models
+- Large-scale dataset collection.
+- Data deduplication.
+- Data filtering.
+- Quality scoring.
+- Data contamination.
+- Dataset mixing.
+- Tokenization pipelines.
+- Data provenance.
+- Synthetic data generation.
+- Data documentation.
+6.2 Pretraining
+- Causal language modelling.
+- Masked language modelling.
+- Model initialization.
+- Training objectives.
+- Compute estimation.
+- Batch-size optimization.
+- Learning-rate schedules.
+- Gradient accumulation.
+- Checkpointing.
+- Training stability.
+- Scaling laws.
+6.3 Fine-tuning
+- Transfer learning.
+- Supervised fine-tuning.
+- Instruction tuning.
+- LoRA.
+- QLoRA.
+- PEFT.
+- Quantization.
+- Knowledge distillation.
+- Continued pretraining.
+6.4 Alignment and reinforcement learning
+- Reward modelling.
+- RL fundamentals.
+- Policy gradients.
+- PPO.
+- RLHF.
+- DPO.
+- GRPO.
+- Preference optimization.
+- Reward hacking.
+- Alignment evaluation.
+6.5 Hugging Face ecosystem
+Master:
+- Transformers.
+- Datasets.
+- Tokenizers.
+- Accelerate.
+- PEFT.
+- TRL.
+- Evaluate.
+- Safetensors.
+- Hugging Face Hub.
+Projects
+1. Fine-tune a small language model.
+2. Create a domain-specific instruction dataset.
+3. Compare LoRA and QLoRA.
+4. Build a preference dataset.
+5. Implement a basic DPO experiment.
+6. Publish a model card with evaluation results.
+Milestone: You can explain and execute the complete lifecycle of a foundation model, from data preparation to post-training evaluation.
+PHASE 7 — GPU Programming and AI Performance Engineering
+Duration: Months 24–26
+High-value specialization
+This is where you can differentiate yourself from engineers who only know how to call model APIs.
+7.1 Computer architecture
+- CPU and GPU architecture.
+- Registers.
+- Cache hierarchy.
+- RAM and VRAM.
+- Memory bandwidth.
+- Parallel computing.
+- SIMD and SIMT.
+- Floating-point representation.
+- FP32, FP16, BF16, FP8.
+- Numerical precision.
+7.2 CUDA
+- CUDA programming model.
+- Kernels.
+- Threads.
+- Blocks.
+- Grids.
+- Global memory.
+- Shared memory.
+- Registers.
+- Synchronization.
+- Memory coalescing.
+- Kernel launches.
+- Occupancy.
+7.3 Triton
+- Triton programming model.
+- GPU kernels.
+- Matrix multiplication.
+- Softmax.
+- Reduction operations.
+- Memory optimization.
+- Kernel fusion.
+- Benchmarking.
+- Profiling.
+7.4 LLM inference optimization
+- Prefill and decode.
+- KV cache.
+- PagedAttention.
+- FlashAttention.
+- Continuous batching.
+- Prefix caching.
+- Speculative decoding.
+- Quantized inference.
+- Tensor parallelism.
+- Latency and throughput.
+7.5 AI serving
+- vLLM.
+- SGLang.
+- TensorRT-LLM.
+- GPU utilization.
+- Request scheduling.
+- Load testing.
+- Autoscaling.
+- Model serving.
+Projects
+- CUDA matrix multiplication.
+- Triton softmax kernel.
+- Custom attention kernel.
+- PyTorch vs Triton benchmarking.
+- Optimized LLM inference server.
+Milestone: Take an existing workload, profile it, identify its bottleneck, optimize it and demonstrate measurable improvement.
+PHASE 8 — Distributed AI and Large-Scale Systems
+Duration: Month 27
+8.1 Distributed computing
+- Distributed processes.
+- Communication protocols.
+- Synchronization.
+- Fault tolerance.
+- Collective communication.
+- All-reduce.
+- All-gather.
+- Reduce-scatter.
+- Communication overhead.
+8.2 Distributed training
+- Data Parallelism.
+- Distributed Data Parallel.
+- FSDP.
+- Tensor Parallelism.
+- Pipeline Parallelism.
+- Sequence Parallelism.
+- Expert Parallelism.
+- Hybrid Parallelism.
+8.3 Distributed infrastructure
+- PyTorch Distributed.
+- DeepSpeed.
+- Megatron-LM.
+- NCCL.
+- Ray.
+- Accelerate.
+- Kubernetes.
+- Distributed storage.
+- Checkpoint recovery.
+8.4 Training optimization
+- Activation checkpointing.
+- Gradient accumulation.
+- Mixed precision.
+- Gradient synchronization.
+- Sharding.
+- Memory optimization.
+- GPU utilization.
+- Throughput optimization.
+Projects
+1. Train a model on one GPU.
+2. Train the same model using DDP.
+3. Compare single-GPU and multi-GPU performance.
+4. Implement a small tensor-parallel experiment.
+5. Experiment with FSDP.
+Milestone: Explain the trade-offs between compute, memory, communication and parallelism in large-scale training.
+PHASE 9 — Production AI, MLOps and LLM Systems
+Duration: Months 28–30
+
+Your original roadmap was missing some important production engineering depth.
+9.1 Data and ML infrastructure
+- Data pipelines.
+- ETL and ELT.
+- Batch and streaming processing.
+- Apache Spark.
+- Kafka fundamentals.
+- Data validation.
+- Feature stores.
+- Dataset versioning.
+- Model registries.
+9.2 MLOps
+- MLflow.
+- Weights & Biases.
+- DVC.
+- Model versioning.
+- Experiment tracking.
+- CI/CD for ML.
+- Model monitoring.
+- Data drift.
+- Concept drift.
+- Reproducibility.
+9.3 Advanced RAG
+- Embeddings.
+- Chunking.
+- Dense retrieval.
+- Sparse retrieval.
+- BM25.
+- Hybrid search.
+- Reranking.
+- Query rewriting.
+- Multi-query retrieval.
+- Graph RAG.
+- Multimodal RAG.
+- Retrieval evaluation.
+9.4 Vector databases
+- FAISS.
+- Qdrant.
+- Milvus.
+- Chroma.
+- Pinecone.
+- HNSW.
+- IVF.
+- Approximate nearest neighbours.
+9.5 Agentic AI
+- Agent architectures.
+- Tool calling.
+- ReAct.
+- Planning.
+- Reflection.
+- Memory.
+- Multi-agent systems.
+- MCP.
+- Human-in-the-loop.
+- Agent evaluation.
+- Guardrails.
+- Agent reliability.
+9.6 Production infrastructure
+- FastAPI.
+- Async inference.
+- Redis.
+- PostgreSQL.
+- Message queues.
+- Docker.
+- Kubernetes.
+- Cloud infrastructure.
+- Observability.
+- Authentication.
+- Authorization.
+- Rate limiting.
+- Cost optimization.
+- AI security.
+Projects
+1. Production-grade RAG system.
+2. AI research assistant.
+3. Multi-agent workflow engine.
+4. LLM evaluation platform.
+5. Model monitoring and observability platform.
+Milestone: Build a production AI application that can handle real users, monitor failures, evaluate quality and manage operating costs.
+PHASE 10 — Advanced AI Specializations
+Duration: Months 31–36
+
+You must understand the broader AI ecosystem. But you do not need to become an expert in every specialization simultaneously.
+
+
+10.1 Reinforcement Learning
+- Markov Decision Processes.
+- Bellman equations.
+- Value functions.
+- Q-learning.
+- SARSA.
+- Deep Q-Networks.
+- Policy gradients.
+- Actor-Critic.
+- PPO.
+- Offline RL.
+- RLHF and GRPO.
+
+
+
+
+10.2 Generative AI
+- Autoencoders.
+- Variational Autoencoders.
+- GANs.
+- Diffusion models.
+- Score-based models.
+- Flow matching.
+- Latent diffusion.
+- Image generation.
+- Video generation.
+- Generative evaluation.
+
+
+
+
+10.3 Graph Machine Learning
+- Graph representations.
+- Graph convolutions.
+- GCN.
+- GraphSAGE.
+- GAT.
+- Message passing.
+- Knowledge graphs.
+- Graph Transformers.
+
+
+
+
+10.4 Robotics and Edge AI
+- Sensor fusion.
+- Computer vision for robotics.
+- Localization.
+- SLAM fundamentals.
+- ROS 2.
+- Motion planning.
+- Control systems.
+- Reinforcement learning for robotics.
+- Model quantization.
+- Edge deployment.
+- TinyML.
+
+
+
+Other domains to understand
+- Causal machine learning.
+- Bayesian machine learning.
+- Meta-learning.
+- Few-shot learning.
+- Self-supervised learning.
+- Continual learning.
+- Federated learning.
+- Privacy-preserving ML.
+- AI safety and interpretability.
+- Scientific machine learning.
+Important: Since you are an ENTC student and have already worked on ACS hardware-aware robotics, combining AI with robotics, sensor fusion and edge inference can become a distinctive research direction. You don't need to abandon your electronics background to become an AI engineer.
+PHASE 11 — Research Engineering
+Duration: Months 37–42
+
+This is the difference between someone who uses research papers and someone who can contribute to research.
+11.1 Research methodology
+- Literature reviews.
+- Identifying research gaps.
+- Formulating hypotheses.
+- Designing controlled experiments.
+- Selecting baselines.
+- Reproducibility.
+- Ablation studies.
+- Statistical significance.
+- Error analysis.
+- Research ethics.
+11.2 Research paper curriculum
+Area	Papers to study
+Neural networks	Learning Representations by Back-propagating Errors
+CNN	AlexNet
+Residual learning	ResNet
+Attention	Attention Is All You Need
+Language models	GPT-2
+Scaling	Scaling Laws for Neural Language Models
+Compute optimization	Chinchilla
+Efficient attention	FlashAttention
+Fine-tuning	LoRA
+Preference optimization	DPO
+Reinforcement learning	PPO
+11.3 Reproduce research
+For each selected paper:
+1. Understand the research problem.
+2. Study previous work.
+3. Derive the mathematics.
+4. Implement the method.
+5. Reproduce the baseline.
+6. Compare your results.
+7. Investigate discrepancies.
+8. Conduct ablations.
+9. Document limitations.
+10. Publish reproducible code.
+11.4 Original research
+Select one research direction:
+- Efficient Transformer architectures.
+- Memory-efficient LLM training.
+- Low-cost fine-tuning.
+- Inference optimization.
+- Multilingual models.
+- Multimodal models.
+- Agent reliability.
+- Model evaluation.
+- Robotics and edge AI.
+Deliverables
+- Research proposal.
+- Literature review.
+- Reproducible code.
+- Experimental report.
+- Ablation study.
+- Technical paper.
+- Open-source release.
+Your target should be meaningful research output, not collecting paper titles on your resume.
+PHASE 12 — Open-Source Engineering and Research Reputation
+Duration: Months 43–48 and continuous thereafter
+
+Target ecosystems:
+
+
+Hugging Face
+
+Transformers · Datasets · PEFT
+
+
+
+
+PyTorch
+
+PyTorch repository · Autograd · Compiler · Distributed training.
+
+
+
+
+vLLM
+
+vLLM repository · Inference · Scheduling · Performance.
+
+
+
+
+EleutherAI
+
+EleutherAI projects · Open research · Language models.
+
+
+
+
+NVIDIA CUDA
+
+CUDA samples · GPU programming · Performance.
+
+
+
+Contribution ladder
+1. Read the codebase architecture.
+2. Build and run it locally.
+3. Understand its tests.
+4. Reproduce a bug.
+5. Fix documentation and test problems.
+6. Fix genuine bugs.
+7. Implement meaningful features.
+8. Improve performance.
+9. Add benchmarks.
+10. Participate in technical design discussions.
+Target: 5–10 meaningful merged contributions, with at least one substantial engineering or performance contribution.
+
+A merged PR is not the ultimate objective. The ability to solve problems in complex production codebases is.

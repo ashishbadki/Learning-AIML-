@@ -1,8 +1,0 @@
-Challenge 3: Advanced — Build Prediction API
-Advanced
-- Trained model save karo using joblib.
-- FastAPI application banao.
-- /predict endpoint create karo.
-- Pydantic se input validate karo.
-- Prediction JSON response mein return karo.
-Expected learning: ML + Python Backend + API Engineering.
