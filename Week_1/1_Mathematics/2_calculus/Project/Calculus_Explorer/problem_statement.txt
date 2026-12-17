@@ -1,0 +1,48 @@
+# **13. Your Practical Implementation Challenge**
+
+Theory alone won't make you an AI Engineer.
+
+
+
+Let's build a small Calculus + PyTorch practice project.
+
+**Project: Gradient & Autodiff Explorer**
+
+
+Objective
+
+
+Implement mathematical derivatives manually and compare them against PyTorch's automatic differentiation.
+
+
+
+Project structure
+
+Calculus_Explorer/
+│
+├── main.py
+├── manual_derivatives.py
+├── autodiff.py
+└── README.md
+
+
+Requirements
+
+1. Implement a function (f(x)=x^2+3x+2\\).
+2. Calculate its derivative manually.
+3. Implement numerical differentiation using finite differences.
+4. Calculate the derivative using PyTorch Autograd.
+5. Compare all three results.
+6. Extend the project to a two-variable function and calculate partial derivatives.
+
+Expected comparison
+
+
+
+At \\(x=3\\):
+
+| Method    | Expected derivative |
+| --------- | ------------------- |
+| Manual    | 9                   |
+| Numerical | Approximately 9     |
+| PyTorch   | 9                   |
