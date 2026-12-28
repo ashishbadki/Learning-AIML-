@@ -202,3 +202,6 @@ I will measure my progress based on:
 ⭐ If you find this learning journey useful, feel free to explore the repository and follow along!
 
 **One day at a time. One concept at a time. Building towards becoming an AI/ML Engineer.** 🚀
+
+## Project Requirements
+Python and pip are required; install each project's dependencies using its requirements.txt file.
