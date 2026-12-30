@@ -2,7 +2,7 @@
 
 **My journey from learning Python and Machine Learning fundamentals to becoming a professional AI/ML Engineer.**
 
-This repository documents my day-by-day progress in Artificial Intelligence and Machine Learning. It contains daily coding exercises, practical implementations, mini-projects, challenges, notes, and learnings.
+This repository documents my learning journey in Artificial Intelligence and Machine Learning. It contains topic-based exercises, practical implementations, mini-projects, and notes.
 
 My goal is not just to complete courses but to develop strong engineering fundamentals and the ability to build, deploy, and maintain real-world AI/ML systems.
 
@@ -111,7 +111,7 @@ My learning journey is divided into multiple levels.
 
 ## 📅 Daily Progress Tracker
 
-I will maintain a separate folder for each learning day.
+Work is grouped by learning week and topic rather than by day.
 
 Every day will contain:
 - Concepts studied
@@ -136,30 +136,35 @@ Every day will contain:
 ## 📂 Repository Structure
 
 ```text
-AIML-Engineering-Journey/
-│
-├── Level_0_Software_Engineering_Fundamentals/
-│   ├── Python_For_AI_Engineering/
-│   ├── Data_Structures_Algorithms/
-│   ├── OOP/
-│   ├── Type_Hints_Pydantic/
-│   ├── Async_Programming/
-│   └── Git_GitHub/
-│
-├── Level_1_Mathematics_For_AI/
-│
-├── Level_2_Machine_Learning/
-│
-├── Level_3_Deep_Learning/
-│
-├── Level_4_NLP_Generative_AI/
-│
-├── Level_5_AI_Engineering/
-│
-├── Level_6_Production_Projects/
-│
+Learning-AIML/
+├── Week_0_Mathematical_Foundations/
+│   ├── 01_Linear_Algebra/
+│   ├── 02_Calculus/
+│   ├── 03_Probability_Statistics/
+│   └── 04_Information_Theory/
+├── Week_1_ML_Foundations/
+│   ├── 01_Tokenization/
+│   ├── 02_Transformer_Architecture/
+│   │   ├── numpy_implementation/
+│   │   └── pytorch_implementation/
+│   ├── 03_Word_Embeddings/
+│   │   ├── scripts/
+│   │   ├── src/
+│   │   └── tests/
+│   └── 04_Classical_ML/
+│       └── 01_Linear_Regression/
+├── Week_2_Neural_Networks/
+│   ├── 01_Artificial_Neuron/
+│   ├── 02_Multiple_Neurons/
+│   ├── 03_Activation_Functions/
+│   └── 04_Dense_Layers/
+├── projects/
+│   ├── calculus_explorer/
+│   └── house_price_prediction_lab/
 └── README.md
 ```
+
+Only weeks and topics with existing work are present. New learning areas will be added when they have content to organize.
 
 ---
 
@@ -203,5 +208,48 @@ I will measure my progress based on:
 
 **One day at a time. One concept at a time. Building towards becoming an AI/ML Engineer.** 🚀
 
-## Project Requirements
-Python and pip are required; install each project's dependencies using its requirements.txt file.
+## Running Projects and Tests
+
+Use the project's own `requirements.txt` when it lists dependencies. Some existing exercises do not have a dependency file, and two project requirement files are currently empty, so check the imports in an exercise before running it.
+
+Run the word-embedding explorer from its project directory:
+
+```bash
+cd Week_1_ML_Foundations/03_Word_Embeddings
+python -m pip install -r requirements.txt
+python main.py
+```
+
+Run the house-price experiment from its project directory. The California Housing dataset is fetched by scikit-learn when needed:
+
+```bash
+cd projects/house_price_prediction_lab
+python -m pip install -r requirements.txt
+python src/train.py
+```
+
+Run tests from each project's directory so the existing local imports resolve:
+
+```bash
+cd Week_1_ML_Foundations/01_Tokenization
+python -m pytest -q
+
+cd ../03_Word_Embeddings
+python -m pytest -q tests
+
+cd ../../Week_2_Neural_Networks/01_Artificial_Neuron
+python -m pytest -q
+
+cd ../04_Dense_Layers
+python -m pytest -q
+```
+
+For Transformer tests, run these commands from the repository root:
+
+```bash
+cd Week_1_ML_Foundations/02_Transformer_Architecture
+python -m pytest -q numpy_implementation
+python -m pytest -q pytorch_implementation
+```
+
+The PyTorch tests require PyTorch to be installed in the active Python environment.

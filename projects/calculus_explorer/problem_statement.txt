@@ -18,11 +18,15 @@ Implement mathematical derivatives manually and compare them against PyTorch's a
 
 Project structure
 
-Calculus_Explorer/
+projects/calculus_explorer/
 │
 ├── main.py
 ├── manual_derivatives.py
+├── numerical_derivatives.py
+├── partial_derivatives.py
 ├── autodiff.py
+├── problem_statement.txt
+├── requirements.txt
 └── README.md
 
 
