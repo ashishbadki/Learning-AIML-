@@ -20,10 +20,32 @@ class Neuron:
 
 #Working with multiple neurons
 
+class Layer:
+    def __init__(self, nin, nout):
+        self.neurons = [Neuron(nin) for _ in range(nout)]
+
+    def __call__(self, x):
+        out = [n(x) for n in self.neurons]
+        return out
 
 
-x = [2.0, 3.0]
-n = Neuron(2)
-print(n(x)) 
+class MLP:
+    def __init__(self, nin, nouts):
+        sz = [nin] + nouts
+        self.layers = [Layer(sz[i], sz[i + 1]) for i in range(len(nouts))]
+
+    def __call__(self, x):
+        for layer in self.layers:
+            x = layer(x)
+        return x   
 
 
+x = [2, 3, 4]
+n = MLP(3, [4, 4, 1])
+print(n(x))
+
+xs = [[2, 3, 4], [5, 6, 7], [8, 9, 10]]
+ys = [1.0, -1.0, -1.0, 1.0]
+
+ypred = [n(x) for x in xs]
+print(ypred)
