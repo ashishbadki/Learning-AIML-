@@ -1,7 +1,5 @@
 #inspecting the dataset
 
-from turtle import shape
-
 import pandas as pd
 
 #Load the dataset
